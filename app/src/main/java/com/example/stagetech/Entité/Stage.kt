@@ -1,6 +1,6 @@
 package com.example.stagetech.Entité
 
-class stage (
+class Stage (
     val nomStage: String,
     val localisation: String,
     val salaire: Int?,
