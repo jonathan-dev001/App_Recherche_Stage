@@ -1,3 +1,5 @@
+package com.example.stagetech.présentation.vue
+
 import android.content.Intent
 import android.net.Uri
 import androidx.fragment.app.Fragment
@@ -7,9 +9,9 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.Button
 import android.widget.Toast
-import com.example.stagetech.présentation.IContratVPDescriptionTravail
+import com.example.stagetech.présentation.présenteur.IContratVPDescriptionTravail
 import com.example.stagetech.R
-import com.example.stagetech.présentation.PrésentateurDescriptionTravail
+import com.example.stagetech.présentation.présenteur.PrésentateurDescriptionTravail
 
 class VueDescriptionTravail : Fragment(), IContratVPDescriptionTravail.IVueDescriptionTravail {
     private lateinit var présentateur: IContratVPDescriptionTravail.IPresenteurDescriptionTravail
