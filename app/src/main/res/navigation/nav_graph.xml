@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/rechercheStage">
+
+    <fragment
+        android:id="@+id/rechercheStage"
+        android:name="com.example.stagetech.présentation.vue.RechercheStage"
+        android:label="RechercheStage" >
+        <action
+            android:id="@+id/action_rechercheStage_to_vueDescriptionTravail"
+            app:destination="@id/vueDescriptionTravail" />
+    </fragment>
+    <fragment
+        android:id="@+id/vueDescriptionTravail"
+        android:name="com.example.stagetech.présentation.vue.VueDescriptionTravail"
+        android:label="fragment_description_travail"
+        tools:layout="@layout/fragment_description_travail" />
+    <fragment
+        android:id="@+id/vueÉtudiant"
+        android:name="com.example.stagetech.présentation.Étudiant.VueÉtudiant"
+        android:label="fragment_profile_etudiant"
+        tools:layout="@layout/fragment_profile_etudiant" >
+        <action
+            android:id="@+id/action_vueÉtudiant_to_rechercheStage"
+            app:destination="@id/rechercheStage" />
+    </fragment>
+</navigation>
