@@ -1,4 +1,4 @@
-package com.example.stagetech.présentation
+package com.example.stagetech
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity

@@ -1,4 +1,4 @@
-package com.example.stagetech.présentation.Étudiant
+package com.example.stagetech.Étudiant.Modèle
 
 import com.example.stagetech.Entité.Étudiant
 
