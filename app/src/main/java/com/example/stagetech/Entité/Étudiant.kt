@@ -1,5 +1,7 @@
 package com.example.stagetech.Entité
 
+enum class Dispo {indisponible, dispo, invisible}
+
  class Étudiant {
 
     val id: Int? = null
@@ -14,6 +16,7 @@ package com.example.stagetech.Entité
     val Cv : String? = null
     val mesApplications: MutableList<Stage>? = null
     val stagesEnregistrés: MutableList<Stage>? = null
+    var état : Dispo = Dispo.invisible
 
 
 
