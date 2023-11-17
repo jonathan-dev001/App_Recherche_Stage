@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="30dp"
+        android:text="Publier une offre de stage"
+        android:textSize="25dp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/NomStage"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Titre du stage" />
+
+    <EditText
+        android:id="@+id/NomEntreprise"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Nom de l'entreprise" />
+
+    <EditText
+        android:id="@+id/Salaire"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Salaire du stage" />
+
+    <EditText
+        android:id="@+id/Localisation"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Localisation du stage" />
+
+    <EditText
+        android:id="@+id/Description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:gravity="top|start"
+        android:hint="Description du stage"
+        android:inputType="textMultiLine"
+        android:lines="8" />
+
+    <Button
+        android:id="@+id/btnPublier"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Publier"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp" />
+
+</LinearLayout>
