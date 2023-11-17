@@ -13,6 +13,9 @@
         <action
             android:id="@+id/action_vueÉtudiant_to_pageRechercheStageFragment"
             app:destination="@id/pageRechercheStageFragment" />
+        <action
+            android:id="@+id/action_vueÉtudiant_to_descriptionTravail"
+            app:destination="@id/descriptionTravail" />
     </fragment>
     <fragment
         android:id="@+id/pageRechercheStageFragment"
