@@ -16,6 +16,9 @@
         <action
             android:id="@+id/action_vueÉtudiant_to_descriptionTravail"
             app:destination="@id/descriptionTravail" />
+        <action
+            android:id="@+id/action_vueÉtudiant_to_vueAjoutStage"
+            app:destination="@id/vueAjoutStage" />
     </fragment>
     <fragment
         android:id="@+id/pageRechercheStageFragment"
@@ -31,4 +34,8 @@
         android:name="com.example.stagetech.DescriptionTravail"
         android:label="fragment_description_travail"
         tools:layout="@layout/fragment_description_travail" />
+    <fragment
+        android:id="@+id/vueAjoutStage"
+        android:name="com.example.stagetech.présentation.AjoutStage.VueAjoutStage"
+        android:label="VueAjoutStage" />
 </navigation>

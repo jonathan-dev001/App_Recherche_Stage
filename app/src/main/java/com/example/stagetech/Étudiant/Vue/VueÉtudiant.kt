@@ -48,6 +48,13 @@ class VueÉtudiant : Fragment() {
         buttonVoirDescriptionStage?.setOnClickListener(View.OnClickListener {
             navControlleur.navigate(R.id.action_vueÉtudiant_to_descriptionTravail)
         })*/
+
+        val buttonPublierStage = activity?.findViewById<Button>(R.id.btnCreationStage)
+
+        buttonPublierStage?.setOnClickListener(View.OnClickListener {
+            navControlleur.navigate(R.id.action_vueÉtudiant_to_vueAjoutStage)
+        })
+
         val buttonEnvoyerEmail = activity?.findViewById<Button>(R.id.envoyer_email)
         buttonEnvoyerEmail?.setOnClickListener(View.OnClickListener {
             val intent = Intent(Intent.ACTION_SENDTO)
