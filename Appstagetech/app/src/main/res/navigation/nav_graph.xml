@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/navigation/nav_graph.xml -->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/rechercheStageFragment">
+
+    <fragment
+        android:id="@+id/rechercheStageFragment"
+        android:name="com.example.appstagetech.présentation.stage.Recherche_Stage_Fragment"
+        android:label="Recherche de Stage"
+        tools:layout="@layout/fragment_recherche__stage_" />
+
+    <fragment
+        android:id="@+id/descriptionStageFragment"
+        android:name="com.example.appstagetech.présentation.stage.DescriptionStageFragment"
+        android:label="Description du Stage"
+        tools:layout="@layout/fragment_description_stage" />
+
+    <fragment
+        android:id="@+id/candidatureFragment"
+        android:name="com.example.appstagetech.présentation.candidature.CandidatureFragment"
+        android:label="Candidature"
+        tools:layout="@layout/fragment_candidature" />
+
+    <action
+        android:id="@+id/action_candidatureFragment_to_rechercheStageFragment"
+        app:destination="@id/rechercheStageFragment" />
+
+
+</navigation>

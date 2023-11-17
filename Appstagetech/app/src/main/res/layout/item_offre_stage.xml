@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/textViewStageTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Titre du stage"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/textViewStageDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Description du stage"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/textViewStageSalaire"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Salaire : $1000"
+        android:textColor="#007BFF"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/buttonVisualiserStage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Visualiser le stage"
+        android:background="#007BFF"
+        android:textColor="#FFFFFF" />
+
+
+</LinearLayout>
+

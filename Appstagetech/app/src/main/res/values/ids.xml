@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="action_rechercheStageFragment_to_descriptionStageFragment" type="id" />
+    <item name="action_descriptionStageFragment_to_candidatureFragment" type="id" />
+    <item name="action_candidatureFragment_to_rechercheStageFragment" type="id" />
+</resources>
