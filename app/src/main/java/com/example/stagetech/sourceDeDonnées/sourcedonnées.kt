@@ -12,13 +12,20 @@ class sourcedonnées {
     init {
 
         // Exemple : Ajout de quelques entreprises fictives
-        ajouterEntreprise(Entreprise(1, "Entreprise A", "Description A", "AdresseA.com","rue A, QC"))
-        ajouterEntreprise(Entreprise(2, "Entreprise B", "Description B", "AdresseB.com","rue B, QC"))
+        ajouterEntreprise(Entreprise(1, "CWP Energy", "Description A", "AdresseA.com","rue A, QC"))
+        ajouterEntreprise(Entreprise(2, "workland", "Description B", "AdresseB.com","rue B, QC"))
+        ajouterEntreprise(Entreprise(3, "Apple", "Description B", "AdresseB.com","rue B, QC"))
 
         // Exemple : Ajout de quelques offres de stage fictives
-        ajouterOffreStage(Stage(1,"python", getNomEntrepriseById(1), R.drawable.cwp, "localisation A", 1.0,"description A", "hybrid"))
-        ajouterOffreStage(Stage(2, "JAva", getNomEntrepriseById(2), R.drawable.workland, "localisation B", 2.0,"description B", "tele-travail"))
-        ajouterOffreStage(Stage(3, "C#", getNomEntrepriseById(3), R.drawable.p, "localisation C", 2.0,"description C", "on site"))
+        ajouterOffreStage(Stage(1,"Analyste développeur Python", getNomEntrepriseById(1), R.drawable.cwp, "Montréal, QC", 1.0,"Nous recherchons actuellement un développeur ou une développeuse \nde logiciels intermédiaire/sénior pour compléter notre équipe de Montréal.\n" +
+                "\n" +
+                "Tu souhaites rejoindre l'équipe d'un leader mondial en technologie?", "hybrid"))
+        ajouterOffreStage(Stage(2, "Développeur(euse)logiciel Java", getNomEntrepriseById(2), R.drawable.workland, "Montréal, QC", 2.0,"Nous recherchons actuellement un développeur\n ou une développeuse de logiciels intermédiaire/sénior pour compléter notre équipe de Montréal.\n" +
+                "\n" +
+                "Tu souhaites rejoindre l'équipe d'un leader mondial en technologie?", "télétravail"))
+        ajouterOffreStage(Stage(3, "Développeur C#", getNomEntrepriseById(3), R.drawable.p, "Montréal, QC", 2.0,"Nous recherchons actuellement un développeur ou une développeuse\n de logiciels intermédiaire/sénior pour compléter notre équipe de Montréal.\n" +
+                "\n" +
+                "Tu souhaites rejoindre l'équipe d'un leader mondial en technologie?", "hybrid"))
 
     }
 

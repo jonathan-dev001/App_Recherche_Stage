@@ -20,12 +20,26 @@
         android:label="fragment_page_recherche_stage"
         tools:layout="@layout/fragment_page_recherche_stage" >
         <action
-            android:id="@+id/action_pageRechercheStageFragment_to_descriptionTravail"
-            app:destination="@id/descriptionTravail" />
+            android:id="@+id/action_pageRechercheStageFragment_to_descriptionStage2"
+            app:destination="@id/descriptionStage2" />
+
+        <action
+            android:id="@+id/action_pageRechercheStageFragment_to_vueÉtudiant"
+            app:destination="@id/vueÉtudiant"
+            app:popUpTo="@id/vueÉtudiant"
+            app:popUpToInclusive="true" />
     </fragment>
-    <activity
-        android:id="@+id/descriptionTravail"
-        android:name="com.example.stagetech.DescriptionTravail"
-        android:label="fragment_description_travail"
-        tools:layout="@layout/fragment_description_travail" />
+    <fragment
+        android:id="@+id/descriptionStage2"
+        android:name="com.example.stagetech.Stage.Modèle.Vue.DescriptionStageFragement"
+        android:label="fragment_description_stage"
+        tools:layout="@layout/fragment_description_stage" >
+        <action
+            android:id="@+id/action_descriptionStage2_to_pageRechercheStageFragment"
+            app:destination="@id/pageRechercheStageFragment" />
+        <argument
+            android:name="idStage"
+            app:argType="integer"
+            android:defaultValue="0" />
+    </fragment>
 </navigation>

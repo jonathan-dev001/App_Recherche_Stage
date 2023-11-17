@@ -7,6 +7,8 @@ class TrouverStagePrésentateur (private val vue : ITrouverStagePresentateur.Vue
                                 private val données: sourcedonnées
                                 ): ITrouverStagePresentateur.Présentateur{
 
+
+
     override fun loadOffresStages(offresStages: List<Stage>) {
         vue.afficherListeStages(offresStages)
     }
