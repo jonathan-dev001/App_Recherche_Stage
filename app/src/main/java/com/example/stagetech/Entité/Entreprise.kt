@@ -1,0 +1,14 @@
+package com.example.stagetech.Entité
+
+import com.example.stagetech.Stage.Modèle.Modèle.Stage
+
+data class Entreprise (
+    val idEntreprise: Int,
+    val nomEntreprise: String,
+    val description: String,
+    val siteWeb: String,
+    val adresse: String,
+    val stagesOfferts: MutableList<Stage>? = mutableListOf()
+
+
+)

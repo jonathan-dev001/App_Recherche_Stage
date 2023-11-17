@@ -16,7 +16,7 @@
     </fragment>
     <fragment
         android:id="@+id/pageRechercheStageFragment"
-        android:name="com.example.stagetech.Étudiant.Vue.PageRechercheStageFragment"
+        android:name="com.example.stagetech.Stage.Modèle.Vue.PageRechercheStageFragment"
         android:label="fragment_page_recherche_stage"
         tools:layout="@layout/fragment_page_recherche_stage" >
         <action

@@ -1,0 +1,16 @@
+package com.example.stagetech.Stage.Modèle.Modèle
+
+import com.example.stagetech.Entité.Entreprise
+
+data class Stage (
+    val idStage: Int,
+    val titreStage: String,
+    val nomEntreprise: String?,
+    val logoEntreprise: Int,
+    val localisation: String,
+    val salaire: Double,
+    val description: String,
+    val modeStage: String,
+){
+
+}

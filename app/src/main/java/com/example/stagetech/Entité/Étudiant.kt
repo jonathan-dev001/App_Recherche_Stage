@@ -1,20 +1,23 @@
 package com.example.stagetech.Entité
 
- class Étudiant {
+import com.example.stagetech.Stage.Modèle.Modèle.Stage
 
-    val id: Int? = null
-    val nom: String? = null
-    val prénom: String? = null
-    val description: String? = null
-    val adresse: String? = null
-    val collège: String? = null
-    val spécialité: String? = null
-    val disponibilité: String? = null
-    val bulletinScolaire : String? = null
-    val Cv : String? = null
-    val mesApplications: MutableList<Stage>? = null
-    val stagesEnregistrés: MutableList<Stage>? = null
+data class Étudiant (
+
+    val idÉtudiant: Int,
+    val nom: String,
+    val prénom: String,
+    val description: String,
+    val courriel: String,
+    val adresse: String,
+    val collège: String,
+    val spécialité: String,
+    val disponibilité: String,
+    val bulletinScolaire : String,
+    val Cv : String,
+    val mesApplications: MutableList<Stage> = mutableListOf(),
+    val stagesEnregistrés: MutableList<Stage> = mutableListOf()
 
 
 
- }
+ )
