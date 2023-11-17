@@ -1,3 +1,4 @@
+package com.example.stagetech.présentation
 import android.content.Intent
 import android.net.Uri
 import androidx.fragment.app.Fragment

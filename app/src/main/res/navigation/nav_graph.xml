@@ -29,9 +29,9 @@
             android:id="@+id/action_pageRechercheStageFragment_to_descriptionTravail"
             app:destination="@id/descriptionTravail" />
     </fragment>
-    <activity
+    <fragment
         android:id="@+id/descriptionTravail"
-        android:name="com.example.stagetech.DescriptionTravail"
+        android:name="com.example.stagetech.présentation.VueDescriptionTravail"
         android:label="fragment_description_travail"
         tools:layout="@layout/fragment_description_travail" />
     <fragment

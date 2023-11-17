@@ -57,15 +57,7 @@ class VueÉtudiant : Fragment() {
 
         val buttonEnvoyerEmail = activity?.findViewById<Button>(R.id.envoyer_email)
         buttonEnvoyerEmail?.setOnClickListener(View.OnClickListener {
-            val intent = Intent(Intent.ACTION_SENDTO)
-            intent.data = Uri.parse("mailto:")
-
-            try {
-                startActivity(intent)
-            } catch (e: ActivityNotFoundException) {
-                // Gérer l'exception si aucune application de messagerie n'est trouvée
-                Toast.makeText(context, "Aucune application de messagerie n'est installée", Toast.LENGTH_SHORT).show()
-            }
+            navControlleur.navigate(R.id.action_vueÉtudiant_to_descriptionTravail)
         })
 
     }
