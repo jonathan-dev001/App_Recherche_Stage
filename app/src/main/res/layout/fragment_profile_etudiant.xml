@@ -34,5 +34,29 @@
         app:layout_constraintTop_toBottomOf="@+id/accueilProfile"
         app:layout_constraintVertical_bias="0.203" />
 
+    <Button
+        android:id="@+id/btnCreationStage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Publier un Stage"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/accueilProfile"
+        app:layout_constraintVertical_bias="0.350" />
+
+    <Button
+        android:id="@+id/envoyer_email"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="68dp"
+        android:text="voir detail"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnTrouverStage"
+        app:layout_constraintVertical_bias="0.032" />
+
 
 </androidx.constraintlayout.widget.ConstraintLayout>

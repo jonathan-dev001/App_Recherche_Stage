@@ -13,6 +13,12 @@
         <action
             android:id="@+id/action_vueÉtudiant_to_pageRechercheStageFragment"
             app:destination="@id/pageRechercheStageFragment" />
+        <action
+            android:id="@+id/action_vueÉtudiant_to_descriptionTravail"
+            app:destination="@id/descriptionTravail" />
+        <action
+            android:id="@+id/action_vueÉtudiant_to_vueAjoutStage"
+            app:destination="@id/vueAjoutStage" />
     </fragment>
     <fragment
         android:id="@+id/pageRechercheStageFragment"
