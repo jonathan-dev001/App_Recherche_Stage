@@ -1,0 +1,21 @@
+package com.example.stagetech.Stage.Modèle.Modèle
+
+import com.example.stagetech.Stage.Modèle.pésentateur.IDescriptionStage
+import com.example.stagetech.sourceDeDonnées.sourcedonnées
+
+class DescriptionStageModèle (private val dataSource: sourcedonnées) : IDescriptionStage.Modèle {
+
+    override fun getStageById(idStage: Int): Stage? {
+        val stage = dataSource.getOffreStageById(idStage)
+        return stage?.let {
+            Stage(it.idStage, it.titreStage, it.nomEntreprise, it.logoEntreprise, it.localisation, it.salaire, it.description, it.modeStage
+            //, it.candidatures
+            )
+        }
+    }
+
+
+//    override fun postulerCandidature(candidature: candidature) {
+//        dataSource.ajouterCandidature(candidature)
+//    }
+}

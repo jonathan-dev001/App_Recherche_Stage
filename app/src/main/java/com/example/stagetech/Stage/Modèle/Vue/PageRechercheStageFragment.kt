@@ -8,6 +8,7 @@ import androidx.appcompat.widget.SearchView
 import androidx.fragment.app.Fragment
 import androidx.navigation.NavController
 import androidx.navigation.Navigation
+import androidx.navigation.fragment.findNavController
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.example.stagetech.R
@@ -39,20 +40,21 @@ class PageRechercheStageFragment : Fragment(), ITrouverStagePresentateur.Vue {
         inflater: LayoutInflater, container: ViewGroup?,
         savedInstanceState: Bundle?
     ): View? {
+
+        navControlleur = findNavController()
+
+
         // Inflate the layout for this fragment
         return inflater.inflate(R.layout.fragment_page_recherche_stage, container, false)
     }
 
 
     override fun afficherDetailsStage(offreStage: Stage) {
-        val DescriptionStageFragement = Fragment()
-        //présentateur.onStageDetailsClicked(offreStage)
+
         val bundle = Bundle()
         bundle.putInt("idStage", offreStage.idStage)
-        DescriptionStageFragement.setArguments(bundle);
 
-        // NavController pour naviguer vers le fragment de détails
-//        navControlleur.navigate(R.id.action_pageRechercheStageFragment_to_descriptionStage2 , bundle)
+       findNavController().navigate(R.id.DescriptionStageFragement, bundle)
     }
 
 
@@ -68,7 +70,7 @@ class PageRechercheStageFragment : Fragment(), ITrouverStagePresentateur.Vue {
         recyclerView.layoutManager = LinearLayoutManager(requireActivity())
         présentateur = TrouverStagePrésentateur(this, données)
 
-        présentateur.loadOffresStages(maListdeStage)
+        présentateur.afficherListeStages(maListdeStage)
       //  adaptateur = UnStageAdaptateur(maListdeStage)
         adaptateur = UnStageAdaptateur(maListdeStage, object : UnStageAdaptateur.OnItemClickListener {
             override fun onItemClick(offreStage: Stage) {

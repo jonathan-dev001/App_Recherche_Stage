@@ -11,7 +11,7 @@ interface ITrouverStagePresentateur {
     }
 
     interface Présentateur {
-        fun loadOffresStages(offresStages: List<Stage>){}
+        fun afficherListeStages(offresStages: List<Stage>){}
         fun onStageClicked(offreStage: Stage){}
         fun onStageDetailsClicked(offreStage: Stage){}
     }

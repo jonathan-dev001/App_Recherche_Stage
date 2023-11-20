@@ -12,18 +12,64 @@
 
         />
 
-    <TextView
+
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:text="@string/hello_blank_fragment" />
+        android:orientation="vertical">
 
+        <TextView
+            android:id="@+id/textViewStageTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp"
+            android:text="Titre du stage"
+            android:textSize="24sp"
+            android:textStyle="bold" />
 
-    <TextView
-        android:id="@+id/idStage"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Description du stage"
-        android:textSize="18sp"
-        android:layout_marginBottom="16dp" />
+        <TextView
+            android:id="@+id/idStage"
+            android:layout_width="match_parent"
+            android:layout_height="171dp"
+            android:layout_marginBottom="16dp"
+            android:text="Description du stage"
+            android:textSize="18sp" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <TextView
+                android:id="@+id/textViewStageDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:text="Description du stage"
+                android:textSize="18sp" />
+
+        </ScrollView>
+
+        <TextView
+            android:id="@+id/textViewStageSalaire"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Salaire : $1000"
+            android:textColor="#007BFF"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/buttonPostuler"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="#007BFF"
+            android:gravity="center"
+            android:text="Postuler"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp" />
+    </LinearLayout>
 
 </FrameLayout>
