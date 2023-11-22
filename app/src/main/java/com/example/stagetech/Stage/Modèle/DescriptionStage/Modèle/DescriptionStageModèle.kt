@@ -9,7 +9,7 @@ class DescriptionStageModèle (private val dataSource: sourcedonnées) : IDescri
     override fun getStageById(idStage: Int): Stage? {
         val stage = dataSource.getOffreStageById(idStage)
         return stage?.let {
-            Stage(it.idStage, it.titreStage, it.nomEntreprise, it.logoEntreprise, it.localisation, it.salaire, it.description, it.modeStage
+            Stage(it.idStage, it.titreStage, it.nomEntreprise, it.logoEntreprise, it.localisation, it.salaire, it.descriptionPoste, it.taches, it.competences, it.modeStage
             //, it.candidatures
             )
         }

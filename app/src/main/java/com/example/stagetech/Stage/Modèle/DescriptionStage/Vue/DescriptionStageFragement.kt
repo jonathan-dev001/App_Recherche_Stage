@@ -68,7 +68,7 @@ class DescriptionStageFragement : Fragment(), IDescriptionStage.Vue {
 
     override fun showStageDetails(stage: Stage) {
         textViewStageTitle.text = stage.titreStage
-        textViewStageDescription.text = stage.description
+        textViewStageDescription.text = stage.descriptionPoste
         textViewStageSalaire.text = stage.salaire.toString()
     }
 
