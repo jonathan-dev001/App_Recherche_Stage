@@ -6,6 +6,7 @@ data class Entreprise (
     val idEntreprise: Int,
     val nomEntreprise: String,
     val description: String,
+   // val descriptionEntreprise: String,
     val siteWeb: String,
     val adresse: String,
     val stagesOfferts: MutableList<Stage>? = mutableListOf()

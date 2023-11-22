@@ -10,6 +10,9 @@ data class Stage (
     val localisation: String,
     val salaire: Double,
     val description: String,
+//    val descriptionPoste: String,
+//    val taches: String,
+//    val competences: String,
     val modeStage: String,
 ){
 

@@ -18,8 +18,10 @@ class UnStageAdaptateur (var maList: List<Stage>,
         val logoEntreprise : ImageView = itemView.findViewById(R.id.logoEntreprise)
         val titreStage : TextView = itemView.findViewById(R.id.titreStage)
         val nomEntreprise : TextView = itemView.findViewById(R.id.nomEntreprise)
-        val descriptionStage : TextView = itemView.findViewById(R.id.descriptionStage)
+        val address : TextView = itemView.findViewById(R.id.address)
+        val modeStage : TextView = itemView.findViewById(R.id.modeStage)
         var buttonVoirPlus : Button = itemView.findViewById(R.id.buttonVoirPlus)
+        var enregistrerStage_btn : Button = itemView.findViewById(R.id.enregistrerStage_btn)
 
     }
 
@@ -35,8 +37,10 @@ class UnStageAdaptateur (var maList: List<Stage>,
         holder.logoEntreprise.setImageResource(maList[position].logoEntreprise)
         holder.titreStage.text = maList[position].titreStage
         holder.nomEntreprise.text = maList[position].nomEntreprise
-        holder.descriptionStage.text = maList[position].modeStage
+        holder.address.text = maList[position].localisation
+        holder.modeStage.text = maList[position].modeStage
         holder.buttonVoirPlus = holder.itemView.findViewById(R.id.buttonVoirPlus)
+        holder.enregistrerStage_btn = holder.itemView.findViewById(R.id.enregistrerStage_btn)
 
 
 
