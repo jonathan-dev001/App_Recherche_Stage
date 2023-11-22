@@ -1,11 +1,11 @@
-package com.example.stagetech.Stage.Modèle.pésentateur
+package com.example.stagetech.Stage.Modèle.RechercheStage.pésentateur
 
-import com.example.stagetech.Stage.Modèle.Modèle.Stage
+import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
 import com.example.stagetech.sourceDeDonnées.sourcedonnées
 
 class TrouverStagePrésentateur (private val vue : ITrouverStagePresentateur.Vue,
                                 private val données: sourcedonnées
-                                ): ITrouverStagePresentateur.Présentateur{
+                                ): ITrouverStagePresentateur.Présentateur {
 
 
 

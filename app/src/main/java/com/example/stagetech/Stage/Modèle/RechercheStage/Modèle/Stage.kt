@@ -1,4 +1,4 @@
-package com.example.stagetech.Stage.Modèle.Modèle
+package com.example.stagetech.Stage.Modèle.RechercheStage.Modèle
 
 import com.example.stagetech.Entité.Entreprise
 

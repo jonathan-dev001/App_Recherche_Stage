@@ -1,6 +1,7 @@
-package com.example.stagetech.Stage.Modèle.Modèle
+package com.example.stagetech.Stage.Modèle.DescriptionStage.Modèle
 
-import com.example.stagetech.Stage.Modèle.pésentateur.IDescriptionStage
+import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
+import com.example.stagetech.Stage.Modèle.DescriptionStage.pésentateur.IDescriptionStage
 import com.example.stagetech.sourceDeDonnées.sourcedonnées
 
 class DescriptionStageModèle (private val dataSource: sourcedonnées) : IDescriptionStage.Modèle {

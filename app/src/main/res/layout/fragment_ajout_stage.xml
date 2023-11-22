@@ -20,6 +20,11 @@
         android:hint="Titre du stage" />
 
     <EditText
+        android:id="@+id/stageId"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="id du stage" />
+    <EditText
         android:id="@+id/NomEntreprise"
         android:layout_width="match_parent"
         android:layout_height="55dp"

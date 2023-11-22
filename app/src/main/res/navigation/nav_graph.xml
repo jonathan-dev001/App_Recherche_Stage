@@ -14,15 +14,18 @@
             android:id="@+id/action_vueÉtudiant_to_pageRechercheStageFragment"
             app:destination="@id/pageRechercheStageFragment" />
         <action
-            android:id="@+id/action_vueÉtudiant_to_descriptionTravail"
-            app:destination="@id/descriptionTravail" />
-        <action
             android:id="@+id/action_vueÉtudiant_to_vueAjoutStage"
             app:destination="@id/vueAjoutStage" />
+        <!--        <action-->
+<!--            android:id="@+id/action_vueÉtudiant_to_descriptionTravail"-->
+<!--            app:destination="@id/descriptionTravail" />-->
+<!--        <action-->
+<!--            android:id="@+id/action_vueÉtudiant_to_vueAjoutStage"-->
+<!--            app:destination="@id/vueAjoutStage" />-->
     </fragment>
     <fragment
         android:id="@+id/pageRechercheStageFragment"
-        android:name="com.example.stagetech.Stage.Modèle.Vue.PageRechercheStageFragment"
+        android:name="com.example.stagetech.Stage.Modèle.RechercheStage.Vue.PageRechercheStageFragment"
         android:label="fragment_page_recherche_stage"
         tools:layout="@layout/fragment_page_recherche_stage" >
         <action
@@ -32,11 +35,15 @@
     </fragment>
     <fragment
         android:id="@+id/DescriptionStageFragement"
-        android:name="com.example.stagetech.Stage.Modèle.Vue.DescriptionStageFragement"
+        android:name="com.example.stagetech.Stage.Modèle.DescriptionStage.Vue.DescriptionStageFragement"
         android:label="fragment_description_stage"
         tools:layout="@layout/fragment_description_stage" >
         <action
             android:id="@+id/action_descriptionStage2_to_pageRechercheStageFragment"
             app:destination="@id/pageRechercheStageFragment" />
     </fragment>
+    <fragment
+        android:id="@+id/vueAjoutStage"
+        android:name="com.example.stagetech.Stage.Modèle.AjoutDeStage.VueAjoutStage"
+        android:label="VueAjoutStage" />
 </navigation>

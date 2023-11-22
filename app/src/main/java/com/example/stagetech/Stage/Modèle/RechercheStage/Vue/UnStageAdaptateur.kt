@@ -1,14 +1,13 @@
-package com.example.stagetech.Stage.Modèle.Vue
+package com.example.stagetech.Stage.Modèle.RechercheStage.Vue
 
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
-import android.widget.AdapterView
 import android.widget.Button
 import android.widget.ImageView
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
-import com.example.stagetech.Stage.Modèle.Modèle.Stage
+import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
 import com.example.stagetech.R
 
 class UnStageAdaptateur (var maList: List<Stage>,
@@ -43,12 +42,12 @@ class UnStageAdaptateur (var maList: List<Stage>,
 
         // Obtenir l'offre de stage à la position actuelle
         val offreStageSpecific = getItem(position) as Stage
-
+//
         holder.buttonVoirPlus.setOnClickListener {clickListener.onDetailsClick(offreStageSpecific)
-
-
+//
+//
         }
-            clickListener.onDetailsClick(offreStageSpecific)
+//            clickListener.onDetailsClick(offreStageSpecific)
         }
 
 

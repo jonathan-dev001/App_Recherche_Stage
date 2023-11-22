@@ -1,12 +1,11 @@
-package com.example.stagetech.Stage.Modèle.pésentateur
+package com.example.stagetech.Stage.Modèle.DescriptionStage.pésentateur
 
-import com.example.stagetech.Stage.Modèle.Modèle.Stage
-import com.example.stagetech.sourceDeDonnées.sourcedonnées
+import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
 
 class DescriptionStagePrésentateur (
     private val vue : IDescriptionStage.Vue,
     private val modèle: IDescriptionStage.Modèle
-    ): IDescriptionStage.Présentateur{
+    ): IDescriptionStage.Présentateur {
 
 
     override fun loadStageDetails(stageId: Int) {

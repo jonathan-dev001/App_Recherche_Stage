@@ -1,6 +1,6 @@
 package com.example.stagetech.Entité
 
-import com.example.stagetech.Stage.Modèle.Modèle.Stage
+import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
 
 data class Étudiant (
 

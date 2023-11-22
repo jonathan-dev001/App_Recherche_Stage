@@ -12,8 +12,8 @@ import android.widget.Toast
 import androidx.fragment.app.Fragment
 import androidx.navigation.NavController
 import androidx.navigation.Navigation
-
 import com.example.stagetech.R
+
 
 /**
  * A simple [Fragment] subclass.
@@ -52,12 +52,12 @@ class VueÉtudiant : Fragment() {
         val buttonPublierStage = activity?.findViewById<Button>(R.id.btnCreationStage)
 
         buttonPublierStage?.setOnClickListener(View.OnClickListener {
-            navControlleur.navigate(R.id.action_vueÉtudiant_to_vueAjoutStage)
+         //   navControlleur.navigate(R.id.action_vueÉtudiant_to_vueAjoutStage)
         })
 
-        val buttonEnvoyerEmail = activity?.findViewById<Button>(R.id.envoyer_email)
-        buttonEnvoyerEmail?.setOnClickListener(View.OnClickListener {
-            navControlleur.navigate(R.id.action_vueÉtudiant_to_descriptionTravail)
+        val CreerUnProfileEntreprise = activity?.findViewById<Button>(R.id.CreerUnProfileEntreprise)
+        CreerUnProfileEntreprise?.setOnClickListener(View.OnClickListener {
+          //  navControlleur.navigate(R.id.action_vueÉtudiant_to_descriptionTravail)
         })
 
     }

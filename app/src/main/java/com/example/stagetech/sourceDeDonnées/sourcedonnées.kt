@@ -1,7 +1,7 @@
 package com.example.stagetech.sourceDeDonnées
 
 import com.example.stagetech.Entité.Entreprise
-import com.example.stagetech.Stage.Modèle.Modèle.Stage
+import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
 import com.example.stagetech.R
 
 class sourcedonnées {
@@ -17,15 +17,21 @@ class sourcedonnées {
         ajouterEntreprise(Entreprise(3, "Apple", "Description B", "AdresseB.com","rue B, QC"))
 
         // Exemple : Ajout de quelques offres de stage fictives
-        ajouterOffreStage(Stage(1,"Analyste développeur Python", getNomEntrepriseById(1), R.drawable.cwp, "Montréal, QC", 1.0,"Nous recherchons actuellement un développeur ou une développeuse \nde logiciels intermédiaire/sénior pour compléter notre équipe de Montréal.\n" +
+        ajouterOffreStage(
+            Stage(1,"Analyste développeur Python", getNomEntrepriseById(1), R.drawable.cwp, "Montréal, QC", 1.0,"Nous recherchons actuellement un développeur ou une développeuse \nde logiciels intermédiaire/sénior pour compléter notre équipe de Montréal.\n" +
                 "\n" +
-                "Tu souhaites rejoindre l'équipe d'un leader mondial en technologie?", "hybrid"))
-        ajouterOffreStage(Stage(2, "Développeur(euse)logiciel Java", getNomEntrepriseById(2), R.drawable.workland, "Montréal, QC", 2.0,"Nous recherchons actuellement un développeur\n ou une développeuse de logiciels intermédiaire/sénior pour compléter notre équipe de Montréal.\n" +
+                "Tu souhaites rejoindre l'équipe d'un leader mondial en technologie?", "hybrid")
+        )
+        ajouterOffreStage(
+            Stage(2, "Développeur(euse)logiciel Java", getNomEntrepriseById(2), R.drawable.workland, "Montréal, QC", 2.0,"Nous recherchons actuellement un développeur\n ou une développeuse de logiciels intermédiaire/sénior pour compléter notre équipe de Montréal.\n" +
                 "\n" +
-                "Tu souhaites rejoindre l'équipe d'un leader mondial en technologie?", "télétravail"))
-        ajouterOffreStage(Stage(3, "Développeur C#", getNomEntrepriseById(3), R.drawable.p, "Montréal, QC", 2.0,"Nous recherchons actuellement un développeur ou une développeuse\n de logiciels intermédiaire/sénior pour compléter notre équipe de Montréal.\n" +
+                "Tu souhaites rejoindre l'équipe d'un leader mondial en technologie?", "télétravail")
+        )
+        ajouterOffreStage(
+            Stage(3, "Développeur C#", getNomEntrepriseById(3), R.drawable.p, "Montréal, QC", 2.0,"Nous recherchons actuellement un développeur ou une développeuse\n de logiciels intermédiaire/sénior pour compléter notre équipe de Montréal.\n" +
                 "\n" +
-                "Tu souhaites rejoindre l'équipe d'un leader mondial en technologie?", "hybrid"))
+                "Tu souhaites rejoindre l'équipe d'un leader mondial en technologie?", "hybrid")
+        )
 
     }
 

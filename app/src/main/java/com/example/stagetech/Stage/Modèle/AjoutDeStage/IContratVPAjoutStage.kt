@@ -1,6 +1,6 @@
-package com.example.stagetech.présentation.AjoutStage
+package com.example.stagetech.Stage.Modèle.AjoutDeStage
 
-import com.example.stagetech.Entité.Stage
+import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
 
 interface IContratVPAjoutStage {
 

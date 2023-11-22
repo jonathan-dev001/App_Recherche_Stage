@@ -47,15 +47,15 @@
         app:layout_constraintVertical_bias="0.350" />
 
     <Button
-        android:id="@+id/envoyer_email"
+        android:id="@+id/CreerUnProfileEntreprise"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="68dp"
-        android:text="voir detail"
+        android:text="Creer Profile Entreprise"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/btnTrouverStage"
+        app:layout_constraintTop_toBottomOf="@+id/btnCreationStage"
         app:layout_constraintVertical_bias="0.032" />
 
 

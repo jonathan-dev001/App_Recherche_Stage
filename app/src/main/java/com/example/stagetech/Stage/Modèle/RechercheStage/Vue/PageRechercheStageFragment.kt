@@ -1,4 +1,4 @@
-package com.example.stagetech.Stage.Modèle.Vue
+package com.example.stagetech.Stage.Modèle.RechercheStage.Vue
 
 import android.os.Bundle
 import android.view.LayoutInflater
@@ -12,9 +12,9 @@ import androidx.navigation.fragment.findNavController
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.example.stagetech.R
-import com.example.stagetech.Stage.Modèle.Modèle.Stage
-import com.example.stagetech.Stage.Modèle.pésentateur.ITrouverStagePresentateur
-import com.example.stagetech.Stage.Modèle.pésentateur.TrouverStagePrésentateur
+import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
+import com.example.stagetech.Stage.Modèle.RechercheStage.pésentateur.ITrouverStagePresentateur
+import com.example.stagetech.Stage.Modèle.RechercheStage.pésentateur.TrouverStagePrésentateur
 import com.example.stagetech.sourceDeDonnées.sourcedonnées
 
 /**
@@ -41,7 +41,7 @@ class PageRechercheStageFragment : Fragment(), ITrouverStagePresentateur.Vue {
         savedInstanceState: Bundle?
     ): View? {
 
-        navControlleur = findNavController()
+       // navControlleur = findNavController()
 
 
         // Inflate the layout for this fragment
@@ -88,16 +88,15 @@ class PageRechercheStageFragment : Fragment(), ITrouverStagePresentateur.Vue {
         recyclerView.adapter = adaptateur
 
 
-
         searchView.setOnQueryTextListener(object : SearchView.OnQueryTextListener {
             override fun onQueryTextSubmit(query: String?): Boolean {
                 return false
             }
 
             override fun onQueryTextChange(newText: String): Boolean {
-                val filteredList = données.rechercherStages(newText)
+                val listeFiltrées = données.rechercherStages(newText)
                 //filtreMaList(newText)
-                adaptateur.setFilteredList(filteredList)
+                adaptateur.setFilteredList(listeFiltrées)
                 return true
             }
 
