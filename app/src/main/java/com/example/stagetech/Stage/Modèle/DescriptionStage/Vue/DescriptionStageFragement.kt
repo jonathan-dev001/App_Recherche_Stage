@@ -6,6 +6,7 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.Button
+import android.widget.ImageView
 import android.widget.TextView
 import androidx.navigation.NavController
 import com.example.stagetech.R
@@ -20,11 +21,17 @@ class DescriptionStageFragement : Fragment(), IDescriptionStage.Vue {
     private lateinit var présentateur: IDescriptionStage.Présentateur
     private lateinit var modèle: IDescriptionStage.Modèle
 
-    private lateinit var textViewidStage: TextView
+    private lateinit var idStage: TextView
 
-    private lateinit var textViewStageTitle: TextView
-    private lateinit var textViewStageDescription: TextView
-    private lateinit var textViewStageSalaire: TextView
+    private lateinit var titreStage: TextView
+    private lateinit var logoEntreprise: ImageView
+    private lateinit var nomEntreprise: TextView
+    private lateinit var address: TextView
+    private lateinit var salaire: TextView
+    private lateinit var DescriptionPoste: TextView
+    private lateinit var tachesAfaire: TextView
+    private lateinit var modeStage: TextView
+    private lateinit var competences: TextView
 
     lateinit var navControlleur: NavController
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -37,21 +44,22 @@ class DescriptionStageFragement : Fragment(), IDescriptionStage.Vue {
     ): View? {
 
         val view = inflater.inflate(R.layout.fragment_description_stage, container, false)
-
         modèle = DescriptionStageModèle(sourcedonnées())
         présentateur = DescriptionStagePrésentateur(this, modèle)
 
         val stageId = arguments?.getInt("idStage") ?: -1
 
 
-        textViewidStage = view.findViewById(R.id.idStage)
-        textViewStageTitle = view?.findViewById(R.id.textViewStageTitle)!!
-        textViewStageDescription = view?.findViewById(R.id.textViewStageDescription)!!
-        textViewStageSalaire = view?.findViewById(R.id.textViewStageSalaire)!!
-
-
-
-
+        idStage = view.findViewById(R.id.idStage)
+        titreStage = view.findViewById(R.id.titreStage)
+        logoEntreprise = view.findViewById(R.id.logoEntreprise)
+        nomEntreprise = view.findViewById(R.id.nomEntreprise)
+        address = view.findViewById(R.id.address)
+        salaire = view.findViewById(R.id.salaire)
+        DescriptionPoste = view.findViewById(R.id.DescriptionPoste)
+        tachesAfaire = view.findViewById(R.id.tachesAfaire)
+        competences = view.findViewById(R.id.competences)
+        modeStage = view.findViewById(R.id.modeStage)
 
 
         présentateur.loadStageDetails(stageId)
@@ -67,9 +75,16 @@ class DescriptionStageFragement : Fragment(), IDescriptionStage.Vue {
     }
 
     override fun showStageDetails(stage: Stage) {
-        textViewStageTitle.text = stage.titreStage
-        textViewStageDescription.text = stage.descriptionPoste
-        textViewStageSalaire.text = stage.salaire.toString()
+        titreStage.text = stage.titreStage
+        logoEntreprise.setImageResource(stage.logoEntreprise)
+        nomEntreprise.text = stage.nomEntreprise?.nomEntreprise
+        address.text = stage.localisation
+        salaire.text = stage.salaire.toString()
+        DescriptionPoste.text = stage.descriptionPoste
+        tachesAfaire.text = stage.taches
+        competences.text = stage.competences
+        modeStage.text = stage.modeStage
+
     }
 
     override fun showStageNotFound() {

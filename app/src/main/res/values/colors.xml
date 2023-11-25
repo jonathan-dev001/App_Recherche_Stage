@@ -8,4 +8,7 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
     <color name="yellow">#F8AA34</color>
+    <color name="Beige">#FBF8F4</color>
+    <color name="DarkBeige">#FFF5E5</color>
+    <color name="Red">#F84535</color>
 </resources>

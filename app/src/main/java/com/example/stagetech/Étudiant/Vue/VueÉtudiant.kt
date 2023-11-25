@@ -12,17 +12,23 @@ import android.widget.Toast
 import androidx.fragment.app.Fragment
 import androidx.navigation.NavController
 import androidx.navigation.Navigation
+import androidx.navigation.fragment.NavHostFragment
+import androidx.navigation.ui.NavigationUI
+import androidx.navigation.ui.NavigationUI.setupWithNavController
 import com.example.stagetech.R
+import com.google.android.material.bottomnavigation.BottomNavigationView
 
+import androidx.activity.ComponentActivity
+import androidx.appcompat.app.AppCompatActivity
 
-/**
- * A simple [Fragment] subclass.
- * Use the [VueÉtudiant.newInstance] factory method to
- * create an instance of this fragment.
- */
+import androidx.navigation.ui.NavigationUI.setupWithNavController
+import androidx.navigation.ui.setupWithNavController
+import com.example.stagetech.Stage.Modèle.RechercheStage.Vue.PageRechercheStageFragment
+import com.example.stagetech.Étudiant.Vue.VueÉtudiant
+
 class VueÉtudiant : Fragment() {
 
-    lateinit var navControlleur: NavController
+    private lateinit var navControlleur: NavController
 
     override fun onCreateView(
         inflater: LayoutInflater, container: ViewGroup?,
@@ -30,12 +36,21 @@ class VueÉtudiant : Fragment() {
     ): View? {
         // Inflate the layout for this fragment
 
-        return inflater.inflate(R.layout.fragment_profile_etudiant, container, false)
+        val view =  inflater.inflate(R.layout.fragment_profile_etudiant, container, false)
+
+//        val navHostFragment = activity?.supportFragmentManager?.findFragmentById(R.id.mainContainer) as NavHostFragment
+//        navControlleur = navHostFragment.navController
+//        val bottomNavigationView = view.findViewById<BottomNavigationView>(R.id.bottomNavigationView)
+//        NavigationUI.setupWithNavController(bottomNavigationView, navControlleur)
+
+        return view
     }
 
     override
     fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+
+
 
         navControlleur = Navigation.findNavController( view )
 

@@ -16,12 +16,6 @@
         <action
             android:id="@+id/action_vueÉtudiant_to_vueAjoutStage"
             app:destination="@id/vueAjoutStage" />
-        <!--        <action-->
-<!--            android:id="@+id/action_vueÉtudiant_to_descriptionTravail"-->
-<!--            app:destination="@id/descriptionTravail" />-->
-<!--        <action-->
-<!--            android:id="@+id/action_vueÉtudiant_to_vueAjoutStage"-->
-<!--            app:destination="@id/vueAjoutStage" />-->
     </fragment>
     <fragment
         android:id="@+id/pageRechercheStageFragment"
@@ -31,6 +25,9 @@
         <action
             android:id="@+id/action_pageRechercheStageFragment_to_DescriptionStageFragement"
             app:destination="@id/DescriptionStageFragement" />
+        <action
+            android:id="@+id/action_pageRechercheStageFragment_to_vueÉtudiant"
+            app:destination="@id/vueÉtudiant" />
 
     </fragment>
     <fragment

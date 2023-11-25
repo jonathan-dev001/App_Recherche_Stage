@@ -1,99 +1,185 @@
 <?xml version="1.0" encoding="utf-8"?>
 
 
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".Stage.Modèle.DescriptionStage.Vue.DescriptionStageFragement">
-
-
-
-
-
-    <RelativeLayout
-        xmlns:android="http://schemas.android.com/apk/res/android"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        xmlns:ads="http://schemas.android.com/apk/res-auto">
-
-
-    <ImageView
-        android:id="@+id/logo"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:src="@drawable/backgroundwhiteyellow"
-        android:scaleType="fitXY"/>
-
-    <!-- TODO: Update blank fragment layout -->
-
-    <androidx.fragment.app.FragmentContainerView
-        android:id="@+id/fragmentContainerView3"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-
-        />
-
+    android:background="@drawable/background_yellow_black" >
+<ScrollView
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scaleType="fitXY"
+    android:padding="16dp">
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:orientation="vertical">
-
-        <TextView
-            android:id="@+id/textViewStageTitle"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_gravity="center_horizontal"
-            android:layout_marginBottom="16dp"
-            android:text="Titre du stage"
-            android:textSize="24sp"
-            android:textStyle="bold" />
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="@color/white">
 
         <TextView
             android:id="@+id/idStage"
             android:layout_width="match_parent"
-            android:layout_height="171dp"
-            android:layout_marginBottom="16dp"
-            android:text="Description du stage"
-            android:textSize="18sp" />
-
-        <ScrollView
-            android:layout_width="match_parent"
-            android:layout_height="0dp"
-            android:layout_weight="1">
-
-            <TextView
-                android:id="@+id/textViewStageDescription"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginBottom="16dp"
-                android:text="Description du stage"
-                android:textSize="18sp" />
-
-        </ScrollView>
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"/>
 
         <TextView
-            android:id="@+id/textViewStageSalaire"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginBottom="16dp"
-            android:text="Salaire"
-            android:textColor="#007BFF"
-            android:textSize="18sp" />
-
-        <Button
-            android:id="@+id/buttonPostuler"
+            android:id="@+id/titreStage"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:text="titre stage" />
+
+        <!-- Logo Image (Assuming it's an ImageView) -->
+        <ImageView
+            android:id="@+id/logoEntreprise"
+            android:layout_width="77dp"
+            android:layout_height="81dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/cwp" />
+
+
+        <TextView
+            android:id="@+id/textViewCompanyName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:text="nom de l'entreprise: "
+            android:layout_marginTop="10dp"
+            />
+        <TextView
+            android:id="@+id/nomEntreprise"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textStyle="italic"
+            android:text="Nom de l'entreprise: "
+            />
+
+
+        <TextView
+            android:id="@+id/textViewLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp"
+            android:text="Location:"
+            />
+        <TextView
+            android:id="@+id/address"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Location" />
+
+        <TextView
+            android:id="@+id/textViewSalary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:text="Salaire"
+
+            android:layout_marginTop="10dp"
+            />
+        <TextView
+            android:id="@+id/salaire"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="salaire:"
+            />
+
+        <!-- Description -->
+        <TextView
+            android:id="@+id/textViewDescription"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Description du stage: "
+            android:layout_marginTop="10dp"
+
+         />
+        <TextView
+            android:id="@+id/DescriptionPoste"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Description du stage: "
+            />
+
+        <TextView
+            android:id="@+id/textViewTasks"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="taches: "
+            android:layout_marginTop="10dp"
+            />
+        <TextView
+            android:id="@+id/tachesAfaire"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="taches a faire: " />
+
+        <TextView
+            android:id="@+id/textViewSkills"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Competences: "
+
+            android:layout_marginTop="10dp"
+            />
+        <TextView
+            android:id="@+id/competences"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="competences"
+            />
+
+        <TextView
+            android:id="@+id/textViewMode"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Stage en mode: " />
+        <TextView
+            android:id="@+id/modeStage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mode" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/buttonPostuler"
+            android:layout_width="133dp"
+            android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:background="#007BFF"
+            android:background="@color/Red"
             android:gravity="center"
             android:text="Postuler"
-            android:textColor="#FFFFFF"
+            android:textColor="@color/black"
+            android:textSize="18sp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+
+            android:id="@+id/EnvoyerCourrielHR"
+            android:layout_width="131dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@color/Red"
+            android:gravity="center"
+            android:text="Email"
+            android:textColor="@color/black"
             android:textSize="18sp" />
     </LinearLayout>
 
-    </RelativeLayout>
-
-</FrameLayout>
+</ScrollView>
+</LinearLayout>
