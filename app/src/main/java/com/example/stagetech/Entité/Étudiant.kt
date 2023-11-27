@@ -15,7 +15,7 @@ data class Étudiant (
     var disponibilité: String,
     var bulletinScolaire : String,
     var Cv : String,
-    var mesApplications: MutableList<Stage> = mutableListOf(),
+    var mesApplications: MutableList<Stage> = mutableListOf(), //ajuster pour candidature -> mesCandidatures: MutableList<Candidature> = mutableListOf()
     var stagesEnregistrés: MutableList<Stage> = mutableListOf()
 
 
