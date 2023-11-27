@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="16dp">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Design amélioré en haut -->
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:src="@drawable/formcand"
+                android:scaleType="centerCrop"/>
+
+            <!-- Titre -->
+
+            <!-- Champ pour le nom -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/textInputName"
+                style="@style/parent"
+                android:layout_marginTop="8dp">
+
+                <EditText
+                    android:id="@+id/editTextName"
+                    style="@style/modifiedEditText"
+                    android:hint="Nom"
+                    android:inputType="textPersonName"
+                    android:maxLines="1" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Champ pour le prénom -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/textInputprenom"
+                style="@style/parent"
+                android:layout_marginTop="8dp">
+
+                <EditText
+                    android:id="@+id/editTextprenom"
+                    style="@style/modifiedEditText"
+                    android:hint="Prénom"
+                    android:inputType="text"
+                    android:maxLines="1" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Champ pour le courriel -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/textInputEmail"
+                style="@style/parent"
+                android:layout_marginTop="8dp">
+
+                <EditText
+                    android:id="@+id/editTextEmail"
+                    style="@style/modifiedEditText"
+                    android:hint="Courriel"
+                    android:inputType="textEmailAddress"
+                    android:maxLines="1" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Bouton pour prendre une photo du relevé de notes -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnAjouterReleve"
+                style="@style/loginButton"
+                android:layout_width="336dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="@dimen/loginViewsMargin"
+                android:background="@drawable/buttonbb"
+                android:text="Ajouter Relevé de notes" />
+
+            <!-- Bouton pour sélectionner une image -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnAjouterCV"
+                style="@style/loginButton"
+                android:layout_width="336dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="@dimen/loginViewsMargin"
+                android:background="@drawable/buttonbb"
+                android:text="Ajouter CV" />
+
+            <!-- Bouton pour soumettre le formulaire -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnEnvoyer"
+                style="@style/loginButton"
+                android:layout_width="336dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="@dimen/loginViewsMargin"
+                android:background="@drawable/buttonbb"
+                android:text="Envoyer" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>
+

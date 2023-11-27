@@ -1,6 +1,8 @@
 package com.example.stagetech.sourceDeDonnées
 
+import com.example.stagetech.Entité.Candidature
 import com.example.stagetech.Entité.Entreprise
+import com.example.stagetech.Entité.Étudiant
 import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
 import com.example.stagetech.R
 
@@ -8,6 +10,8 @@ class sourcedonnées {
 
     private val listesDeStage: MutableList<Stage> = mutableListOf()
     private val listesDEntreprises: MutableList<Entreprise> = mutableListOf()
+    private val listesDEtudiants: MutableList<Étudiant> = mutableListOf()
+    private val listesDeCandidatures: MutableList<Candidature> = mutableListOf()
 
     init {
 
@@ -65,6 +69,26 @@ class sourcedonnées {
                 "Tu aimes et connais bien la programmation web ou la programmation orienté objet","hybrid"
         ))
 
+        //étudiants
+        ajouterEtudiant(
+            Étudiant(1,"Dupont", "Alice", "Étudiant en informatique profil web", "alice.dupont@gmail.com",
+                "475 rue bourdaloue, laval, qc", "Collège Rosemont", "Application web - c# & spring boot", "Lundi et mardi de 14h à 17h",
+                "alicenotes.png", "alicecv.pdf")
+        )
+
+        ajouterEtudiant(
+            Étudiant(2, "Tremblay", "Bob", "Étudiant en génie logiciel", "bob.tremblay@hotmail.com",
+                    "356 rue chambly, Montréal, QC", "ÉTS", "Sciences de données - python", "Mercredi de midi à 15h", "bobnotes.png", "bobcv.pdf")
+        )
+
+        //candidatures
+        ajouterCandidature(
+            Candidature("1", 3, listesDEtudiants[0], listesDEtudiants[0].Cv, listesDEtudiants[0].bulletinScolaire , "Accepté" )
+        )
+
+        ajouterCandidature(
+            Candidature("2", 1, listesDEtudiants[1], listesDEtudiants[0].Cv , listesDEtudiants[0].bulletinScolaire, "En Attente"  )
+        )
     }
 
 
@@ -82,6 +106,39 @@ class sourcedonnées {
     }
 
 
+    fun ajouterEtudiant(etudiant: Étudiant) {
+        listesDEtudiants.add(etudiant)
+    }
+
+    fun obtenirEtudiant(): List<Étudiant> {
+        return listesDEtudiants
+    }
+
+    fun getNomEtudiantById(etuId: Int): String? {
+        val etudiant = listesDEtudiants.find { it.idÉtudiant == etuId }
+        return etudiant?.nom
+    }
+
+    fun ajouterCandidature(candidature: Candidature) {
+        listesDeCandidatures.add(candidature)
+    }
+
+    fun obtenirCandidature(): List<Candidature> {
+        return listesDeCandidatures
+    }
+
+    fun getCandidatureÉtat(candCode: String): String? {
+        val candidature = listesDeCandidatures.find { it.code == candCode }
+        return candidature?.état
+    }
+
+    fun rechercherCandidatureParCodeStage(codeStage: String): List<Candidature> {
+        return listesDeCandidatures.filter { it.code == codeStage }
+    }
+
+    fun rechercherCandidatureParCodeÉtudiant(codeÉtudiant: Int): List<Candidature> {
+        return listesDeCandidatures.filter { it.etudiant.idÉtudiant == codeÉtudiant }
+    }
 
 
     fun getDescriptionStageById(stageId: Int): String? {
