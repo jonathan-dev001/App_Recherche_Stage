@@ -81,13 +81,31 @@ class sourcedonnées {
                     "356 rue chambly, Montréal, QC", "ÉTS", "Sciences de données - python", "Mercredi de midi à 15h", "bobnotes.png", "bobcv.pdf")
         )
 
+        ajouterEtudiant(
+            Étudiant(3, "Dussault", "Magalie", "Étudiante en génie logiciel", "mag@gmail.com",
+                "876 rue masson, Montréal, QC", "Polytechnique", "Développement logiciel - java", "Jeudi de midi à 15h", "magnotes.png", "magcv.pdf")
+        )
+
+        ajouterEtudiant(
+            Étudiant(4, "Eljebrine", "Sami", "Étudiant en techniques informatique", "samij@gmail.com",
+                "356 rue lajoie, Montréal, QC", "Ahuntsic", "Développement logiciel - java, spring boot", "Mardi de 10h à 15h", "saminotes.png", "samicv.pdf")
+        )
+
         //candidatures
         ajouterCandidature(
             Candidature("1", 3, listesDEtudiants[0], listesDEtudiants[0].Cv, listesDEtudiants[0].bulletinScolaire , "Accepté" )
         )
 
         ajouterCandidature(
-            Candidature("2", 1, listesDEtudiants[1], listesDEtudiants[0].Cv , listesDEtudiants[0].bulletinScolaire, "En Attente"  )
+            Candidature("2", 1, listesDEtudiants[1], listesDEtudiants[1].Cv , listesDEtudiants[1].bulletinScolaire, "En Attente"  )
+        )
+
+        ajouterCandidature(
+            Candidature("3", 2, listesDEtudiants[2], listesDEtudiants[2].Cv , listesDEtudiants[2].bulletinScolaire, "En Attente"  )
+        )
+
+        ajouterCandidature(
+            Candidature("4", 4, listesDEtudiants[3], listesDEtudiants[3].Cv , listesDEtudiants[3].bulletinScolaire, "Accepté"  )
         )
     }
 

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/action_vueEtudiant"
+        android:icon="@drawable/home"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/action_pageRechercheStageFragment"
+        android:icon="@drawable/search"
+        android:title="Recherche de Stage" />
+
+    <item
+        android:id="@+id/action_vueAjoutStage"
+        android:icon="@drawable/ajout"
+        android:title="Ajout de Stage" />
+
+</menu>

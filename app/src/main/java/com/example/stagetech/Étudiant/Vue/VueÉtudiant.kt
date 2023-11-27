@@ -5,6 +5,9 @@ import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
 import android.view.LayoutInflater
+import android.view.Menu
+import android.view.MenuInflater
+import android.view.MenuItem
 import android.view.View
 import android.view.ViewGroup
 import android.widget.Button
@@ -38,11 +41,12 @@ class VueÉtudiant : Fragment() {
 
         val view =  inflater.inflate(R.layout.fragment_profile_etudiant, container, false)
 
-//        val navHostFragment = activity?.supportFragmentManager?.findFragmentById(R.id.mainContainer) as NavHostFragment
+ //       val navHostFragment = activity?.supportFragmentManager?.findFragmentById(R.id.mainContainer) as NavHostFragment
 //        navControlleur = navHostFragment.navController
 //        val bottomNavigationView = view.findViewById<BottomNavigationView>(R.id.bottomNavigationView)
 //        NavigationUI.setupWithNavController(bottomNavigationView, navControlleur)
-
+          navControlleur = Navigation.findNavController(requireActivity(), R.id.fragmentContainerView)
+//        setHasOptionsMenu(true)
         return view
     }
 
@@ -80,10 +84,32 @@ class VueÉtudiant : Fragment() {
         })
 
 
+
     }
 
+/* menu a réajuster pour que ca fonctionne
+    override fun onCreateOptionsMenu(menu: Menu, inflater: MenuInflater) {
+        inflater.inflate(R.menu.bottomnav, menu)
+        super.onCreateOptionsMenu(menu, inflater)
+    }
 
-
+    override fun onOptionsItemSelected(item: MenuItem): Boolean {
+        when (item.itemId) {
+            R.id.action_vueEtudiant -> {
+                navControlleur.navigate(R.id.vueÉtudiant)
+                return true
+            }
+            R.id.action_pageRechercheStageFragment -> {
+                navControlleur.navigate(R.id.pageRechercheStageFragment)
+                return true
+            }
+            R.id.action_vueAjoutStage -> {
+                navControlleur.navigate(R.id.vueAjoutStage)
+                return true
+            }
+            else -> return super.onOptionsItemSelected(item)
+        }
+    }*/
 
 
 
