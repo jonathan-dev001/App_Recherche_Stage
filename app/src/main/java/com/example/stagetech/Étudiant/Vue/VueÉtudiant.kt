@@ -58,6 +58,10 @@ class VueÉtudiant : Fragment() {
         buttonTrouverunStage?.setOnClickListener( View.OnClickListener {
             navControlleur.navigate(R.id.action_vueÉtudiant_to_pageRechercheStageFragment)
         })
+        val btnAjouterEtudiant = activity?.findViewById<Button>(R.id.btnAjouterEtudiant)
+        btnAjouterEtudiant?.setOnClickListener( View.OnClickListener {
+            navControlleur.navigate(R.id.action_vueÉtudiant_to_ajoutÉtudiantFragment)
+        })
 
        /* val buttonVoirDescriptionStage = activity?.findViewById<Button>(R.id.voir_description_stage)
         buttonVoirDescriptionStage?.setOnClickListener(View.OnClickListener {
@@ -74,6 +78,7 @@ class VueÉtudiant : Fragment() {
         CreerUnProfileEntreprise?.setOnClickListener(View.OnClickListener {
           //  navControlleur.navigate(R.id.action_vueÉtudiant_to_descriptionTravail)
         })
+
 
     }
 

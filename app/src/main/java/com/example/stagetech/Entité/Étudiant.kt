@@ -5,19 +5,20 @@ import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
 data class Étudiant (
 
     val idÉtudiant: Int,
-    val nom: String,
-    val prénom: String,
-    val description: String,
-    val courriel: String,
-    val adresse: String,
-    val collège: String,
-    val spécialité: String,
-    val disponibilité: String,
-    val bulletinScolaire : String,
-    val Cv : String,
-    val mesApplications: MutableList<Stage> = mutableListOf(),
-    val stagesEnregistrés: MutableList<Stage> = mutableListOf()
+    var nom: String,
+    var prénom: String,
+    var description: String,
+    var courriel: String,
+    var adresse: String,
+    var collège: String,
+    var spécialité: String,
+    var disponibilité: String,
+    var bulletinScolaire : String,
+    var Cv : String,
+    var mesApplications: MutableList<Stage> = mutableListOf(),
+    var stagesEnregistrés: MutableList<Stage> = mutableListOf()
 
 
 
  )
+

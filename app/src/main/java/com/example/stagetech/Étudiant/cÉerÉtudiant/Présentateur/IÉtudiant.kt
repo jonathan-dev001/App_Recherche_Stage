@@ -1,0 +1,53 @@
+package com.example.stagetech.Étudiant.cÉerÉtudiant.Présentateur
+
+import android.app.Application
+import com.example.stagetech.Entité.Étudiant
+import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
+
+interface IÉtudiant {
+
+    interface Vue {
+        fun VoirÉtudiants(étudiants: List<Étudiant>)
+        fun afficherUnÉtudiant(étudiant: Étudiant)
+        fun affichermessageErreur(message: String)
+        fun affichermessageSucces()
+
+//        val idÉtudiant: Int,
+//        val nom: String,
+//        val prénom: String,
+//        val description: String,
+// courriel: String,
+// adresse: String,
+// collège: String,
+// spécialité: String,
+// disponibilité: String,
+// bulletinScolaire : String,
+// Cv : String,
+//        val mesApplications: MutableList<Stage> = mutableListOf(),
+//        val stagesEnregistrés: MutableList<Stage> = mutableListOf()
+
+    }
+
+    interface Présentateur {
+        fun VoirÉtudiants()
+        fun AjouterÉtudiant(nom: String,
+                            prénom: String,
+                            description: String,
+                            courriel: String,
+                            adresse: String,
+                            collège: String,
+                            spécialité: String,
+                            disponibilité: String,
+                            bulletinScolaire : String,
+                            Cv : String,
+                            mesApplication: MutableList<Stage>,
+                            stagesEnregistrés : MutableList<Stage>
+                            )
+
+        fun supprimerÉtudiant(IdÉtudiant: Int)
+        fun modifierÉtudiant(étudiant: Étudiant)
+        fun CreerCompteÉtudiant(nom: String, prénom: String, description: String)
+
+    }
+
+}

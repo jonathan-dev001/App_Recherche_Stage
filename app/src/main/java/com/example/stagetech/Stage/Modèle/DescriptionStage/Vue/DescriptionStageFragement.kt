@@ -9,6 +9,7 @@ import android.widget.Button
 import android.widget.ImageView
 import android.widget.TextView
 import androidx.navigation.NavController
+import androidx.navigation.fragment.findNavController
 import com.example.stagetech.R
 import com.example.stagetech.Stage.Modèle.DescriptionStage.Modèle.DescriptionStageModèle
 import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
