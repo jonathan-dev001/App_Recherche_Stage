@@ -79,7 +79,7 @@ class UnStageAdaptateur (var maList: List<Stage>,
     }
 
     override fun getItemId(position: Int): Long {
-        return maList[position].idStage.toLong()
+        return maList[position].idStage!!.toLong()
     }
 
 

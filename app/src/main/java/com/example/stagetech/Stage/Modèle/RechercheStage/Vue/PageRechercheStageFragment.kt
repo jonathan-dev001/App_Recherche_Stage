@@ -1,6 +1,7 @@
 package com.example.stagetech.Stage.Modèle.RechercheStage.Vue
 
 import android.os.Bundle
+import android.util.Log
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
@@ -52,10 +53,14 @@ class PageRechercheStageFragment : Fragment(), ITrouverStagePresentateur.Vue {
     override fun afficherDetailsStage(offreStage: Stage) {
 
         val bundle = Bundle()
-        bundle.putString("idStage", offreStage.idStage)
+        offreStage.idStage?.let { bundle.putInt("idStage", it) }
 
        findNavController().navigate(R.id.DescriptionStageFragement, bundle)
     }
+
+    fun afficherMessageErreur(message: String) {
+
+        Log.e("Erreur", message)    }
 
 
     override

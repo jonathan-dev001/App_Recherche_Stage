@@ -47,7 +47,7 @@ class DescriptionStageFragement : Fragment(), IDescriptionStage.Vue {
         modèle = DescriptionStageModèle(sourcedonnées())
         présentateur = DescriptionStagePrésentateur(this, modèle)
 
-        val stageId = arguments?.getString("idStage") ?: -1
+        val stageId = arguments?.getInt("idStage") ?: -1
 
 
         idStage = view.findViewById(R.id.idStage)
@@ -62,11 +62,11 @@ class DescriptionStageFragement : Fragment(), IDescriptionStage.Vue {
         modeStage = view.findViewById(R.id.modeStage)
 
 
-        présentateur.loadStageDetails(stageId.toString())
+        présentateur.loadStageDetails(stageId)
 
         val buttonPostuler: Button = view?.findViewById(R.id.buttonPostuler)!!
         buttonPostuler.setOnClickListener {
-            présentateur.onPostulerClicked(stageId.toString())
+            présentateur.onPostulerClicked(stageId)
         }
 
 
@@ -94,11 +94,11 @@ class DescriptionStageFragement : Fragment(), IDescriptionStage.Vue {
 
     override fun afficherDetailsStage(offreStage: Stage) {
         val bundle = Bundle()
-        bundle.putString("stageId", offreStage.idStage)
+        offreStage.idStage?.let { bundle.putInt("stageId", it) }
         navControlleur.navigate(R.id.action_pageRechercheStageFragment_to_DescriptionStageFragement, bundle)
     }
 
-    override fun afficherPageCandidature(stageId: String) {
+    override fun afficherPageCandidature(stageId: Int?) {
         TODO("Not yet implemented")
     }
 

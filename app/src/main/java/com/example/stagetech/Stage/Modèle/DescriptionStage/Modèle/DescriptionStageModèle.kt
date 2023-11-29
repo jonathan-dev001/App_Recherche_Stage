@@ -6,7 +6,7 @@ import com.example.stagetech.sourceDeDonnées.sourcedonnées
 
 class DescriptionStageModèle (private val dataSource: sourcedonnées) : IDescriptionStage.Modèle {
 
-    override fun getStageById(idStage: String): Stage? {
+    override fun getStageById(idStage: Int?): Stage? {
         val stage = dataSource.getOffreStageById(idStage)
         return stage?.let {
             Stage(it.idStage, it.titreStage, it.nomEntreprise, it.logoEntreprise, it.localisation, it.salaire, it.descriptionPoste, it.taches, it.competences, it.modeStage

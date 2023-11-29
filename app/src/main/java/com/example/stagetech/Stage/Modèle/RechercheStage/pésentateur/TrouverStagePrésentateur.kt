@@ -13,6 +13,8 @@ class TrouverStagePrésentateur (private val vue : ITrouverStagePresentateur.Vue
         vue.afficherListeStages(offresStages)
     }
 
+
+
     override fun onStageClicked(offreStage: Stage) {
         vue.afficherDetailsStage(offreStage)
     }

@@ -7,17 +7,17 @@ interface IDescriptionStage {
         fun showStageDetails(stage: Stage)
         fun showStageNotFound()
         fun afficherDetailsStage(offreStage: Stage)
-        fun afficherPageCandidature(stageId: String)
+        fun afficherPageCandidature(stageId: Int?)
     }
 
     interface Présentateur {
-        fun loadStageDetails(stageId: String)
+        fun loadStageDetails(stageId: Int?)
         fun onStageClicked(offreStage: Stage)
-        fun onPostulerClicked(stageId: String)
+        fun onPostulerClicked(stageId: Int?)
     }
 
     interface Modèle {
-        fun getStageById(stageId: String): Stage?
+        fun getStageById(stageId: Int?): Stage?
         //fun postulerCandidature(candidature: Cadidature)
     }
 

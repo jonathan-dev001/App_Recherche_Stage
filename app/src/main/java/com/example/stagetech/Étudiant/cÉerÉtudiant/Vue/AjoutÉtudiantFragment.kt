@@ -16,18 +16,16 @@ import com.example.stagetech.Stage.Modèle.DescriptionStage.Modèle.DescriptionS
 import com.example.stagetech.Stage.Modèle.DescriptionStage.pésentateur.DescriptionStagePrésentateur
 import com.example.stagetech.Stage.Modèle.DescriptionStage.pésentateur.IDescriptionStage
 import com.example.stagetech.sourceDeDonnées.sourcedonnées
+import com.example.stagetech.sourceDeDonnées.ÉtudiantRepository
 import com.example.stagetech.Étudiant.cÉerÉtudiant.Présentateur.IÉtudiant
 import com.example.stagetech.Étudiant.cÉerÉtudiant.Présentateur.ÉtudiantPrésentateur
-import com.google.firebase.database.DatabaseReference
-import com.google.firebase.database.FirebaseDatabase
+
 
 
 class AjoutÉtudiantFragment : Fragment(), IÉtudiant.Vue {
 
 
     private lateinit var présentateurÉtudiant: IÉtudiant.Présentateur
-    private lateinit var dbRef: DatabaseReference
-    //private lateinit var modèle: ÉtudiantModèle
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -39,8 +37,6 @@ class AjoutÉtudiantFragment : Fragment(), IÉtudiant.Vue {
         savedInstanceState: Bundle?
     ): View? {
         val view = inflater.inflate(R.layout.fragment_ajoutetudiant, container, false)
-//        modèle = ÉtudiantModèle(sourcedonnées())
-//        présentateur = ÉtudiantPrésentateur(this, modèle)
 
         return view
     }
@@ -48,7 +44,11 @@ class AjoutÉtudiantFragment : Fragment(), IÉtudiant.Vue {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
-        présentateurÉtudiant = ÉtudiantPrésentateur(this)
+
+
+        val repository = ÉtudiantRepository(requireContext())
+        présentateurÉtudiant = ÉtudiantPrésentateur(repository,this)
+
 
         val ajouterEtudiant: Button = view.findViewById(R.id.btnAjouterEtudiant)
 
@@ -56,7 +56,8 @@ class AjoutÉtudiantFragment : Fragment(), IÉtudiant.Vue {
             val nom = view.findViewById<EditText>(R.id.editTextName).text.toString()
             val prenom = view.findViewById<EditText>(R.id.editTextprenom).text.toString()
             val courriel = view.findViewById<EditText>(R.id.editTextEmail).text.toString()
-            présentateurÉtudiant.CreerCompteÉtudiant(nom, prenom, courriel)
+            val étudiant = Étudiant(null, nom, prenom, "", courriel,"","","","","","")
+            (présentateurÉtudiant as ÉtudiantPrésentateur).ajouterÉtudiant(étudiant)
         }
 
 
@@ -64,18 +65,7 @@ class AjoutÉtudiantFragment : Fragment(), IÉtudiant.Vue {
     }
 
 
-//    nom: String,
-//    prénom: String,
-//    description: String,
-//    courriel: String,
-//    adresse: String,
-//    collège: String,
-//    spécialité: String,
-//    disponibilité: String,
-//    bulletinScolaire : String,
-//    Cv : String,
-//    mesApplication: MutableList<Stage>,
-//    stagesEnregistrés : MutableList<Stage>,
+
 
     override fun VoirÉtudiants(étudiants: List<Étudiant>) {
         for (étudiant in étudiants) {
@@ -99,9 +89,12 @@ class AjoutÉtudiantFragment : Fragment(), IÉtudiant.Vue {
         )
     }
 
+    override fun ApresAjoutEtudiant() {
+        TODO("Not yet implemented")
+    }
 
 
-override fun affichermessageErreur(message: String) {
+    override fun affichermessageErreur(message: String) {
     AlertDialog.Builder(requireContext())
         .setTitle("Erreur")
         .setMessage("Erreur, Champs vide ou incorrect!!")

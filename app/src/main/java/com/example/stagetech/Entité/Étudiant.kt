@@ -4,7 +4,7 @@ import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
 
 data class Étudiant(
 
-    val idÉtudiant: String?,
+    val idÉtudiant: Int?,
     var nom: String,
     var prénom: String,
     //var motDePasse: String,

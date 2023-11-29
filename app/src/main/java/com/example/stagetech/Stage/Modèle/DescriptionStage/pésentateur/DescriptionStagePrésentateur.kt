@@ -8,8 +8,8 @@ class DescriptionStagePrésentateur (
     ): IDescriptionStage.Présentateur {
 
 
-    override fun loadStageDetails(stageId: String) {
-        val stage = modèle.getStageById(stageId.toString())
+    override fun loadStageDetails(stageId: Int?) {
+        val stage = modèle.getStageById(stageId)
         if (stage != null) {
             vue.showStageDetails(stage)
         } else {
@@ -21,7 +21,7 @@ class DescriptionStagePrésentateur (
         vue.afficherDetailsStage(offreStage)
     }
 
-    override fun onPostulerClicked(stageId: String) {
+    override fun onPostulerClicked(stageId: Int?) {
         vue.afficherPageCandidature(stageId)
     }
 

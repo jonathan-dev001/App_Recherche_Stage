@@ -26,7 +26,7 @@ class sourcedonnées {
         ajouterEntreprise(Entreprise(3, "Apple", "Notre spécialité, c'est d'optimiser! Et nous sommes fiers de notre expertise." +
                 " Nous mettons à profit notre intelligence collective pour impacter la vie des gens en améliorant l'efficacité de la mobilité urbaine." +
                 " Nos solutions logicielles innovantes et nos services experts dans les domaines du transport collectif et des opérations postales sont " +
-                "reconnus partout dans le monde.", R.drawable.giro, 300,"HR@giro.ca", "https://www.Apple.com/","Montréal, QC",
+                "reconnus partout dans le monde.", R.drawable.p, 300,"HR@giro.ca", "https://www.Apple.com/","Montréal, QC",
 
             )
                 )
@@ -45,7 +45,7 @@ class sourcedonnées {
 //                "Tu aimes et connais bien la programmation web ou la programmation orienté objet","hybrid")
 //                )
 //        ajouterOffreStage(
-//            Stage(2, "Développeur(euse)logiciel Java", getEntrepriseById(2), R.drawable.workland, "Montréal, QC", 2.0,"Nous recherchons actuellement un développeur\n ou une développeuse de logiciels intermédiaire/sénior pour compléter notre" +
+//            Stage(2, "Développeur(euse)logiciel Java", getEntrepriseById(2), R.drawable.workland, "Montréal, QC", 2.0,"Nous recherchons actuellement un développeur ou une développeuse de logiciels intermédiaire/sénior pour compléter notre" +
 //                    " équipe de Montréal.\n" +
 //                "\n" +
 //                "Tu souhaites rejoindre l'équipe d'un leader mondial en technologie?", "De développer de nouvelles fonctionnalités dans les applications",
@@ -59,9 +59,8 @@ class sourcedonnées {
 //                "Tu aimes et connais bien la programmation web ou la programmation orienté objet", "hybrid")
 //                    )
 //        ajouterOffreStage(
-//            Stage(4, " Stagiaire en développement logiciel", getEntrepriseById(4), R.drawable.giro, "Montréal, QC", 2.0,"GIRO est à la recherche de plusieurs stagiaires en développement de logiciel" +
-//                    " pour la session d'hiver 2024. Chez GIRO, tu feras partie intégrante d’une équipe de développement et collaborera avec des experts logiciels qui ont une riche expertise dans le domaine du transport en commun et des services postaux. " +
-//                    "Viens grandir et apprendre parmi nous ! Et qui sait ? Peut-être que tu tomberas en amour avec notre domaine d’expertise et désireras y débuter ta carrière .", "De développer de nouvelles fonctionnalités dans les applications",
+//            Stage(4, " Stagiaire en développement logiciel", getEntrepriseById(4), R.drawable.giro, "Montréal, QC", 2.0,
+    //            "GIRO est à la recherche de plusieurs stagiaires en développement de logiciel pour la session d'hiver 2024. Chez GIRO, tu feras partie intégrante d’une équipe de développement et collaborera avec des experts logiciels qui ont une riche expertise dans le domaine du transport en commun et des services postaux. Viens grandir et apprendre parmi nous ! Et qui sait ? Peut-être que tu tomberas en amour avec notre domaine d’expertise et désireras y débuter ta carrière .", "De développer de nouvelles fonctionnalités dans les applications",
 //                "Tu aimes et connais bien la programmation web ou la programmation orienté objet","hybrid"
 //        ))
 
@@ -84,7 +83,7 @@ class sourcedonnées {
 
 
 
-    fun getDescriptionStageById(stageId: String): String? {
+    fun getDescriptionStageById(stageId: Int?): String? {
         val stage = listesDeStage.find { it.idStage == stageId }
         return stage?.descriptionPoste
     }
@@ -105,7 +104,7 @@ class sourcedonnées {
 
 
     // Méthode pour obtenir une offre de stage par ID
-    fun getOffreStageById(id: String): Stage? {
+    fun getOffreStageById(id: Int?): Stage? {
         return listesDeStage.find { it.idStage == id }
     }
 

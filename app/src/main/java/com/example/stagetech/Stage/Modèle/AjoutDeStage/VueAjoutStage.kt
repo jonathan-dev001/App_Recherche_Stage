@@ -1,23 +1,31 @@
 package com.example.stagetech.Stage.Modèle.AjoutDeStage
 
+import android.app.Activity
 import android.app.AlertDialog
+import android.content.Intent
+import android.graphics.BitmapFactory
+import android.graphics.drawable.BitmapDrawable
+import android.net.Uri
 import android.os.Bundle
+import android.provider.MediaStore
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.Button
 import android.widget.EditText
+import android.widget.ImageView
 import android.widget.Toast
 import androidx.fragment.app.Fragment
 import com.example.stagetech.Entité.Étudiant
 import com.example.stagetech.R
 import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
+import com.example.stagetech.sourceDeDonnées.StageRepository
 import com.example.stagetech.Étudiant.cÉerÉtudiant.Présentateur.ÉtudiantPrésentateur
-import com.google.firebase.database.DatabaseReference
 
 class VueAjoutStage : Fragment(), IContratVPAjoutStage.Vue {
 
     private lateinit var présentateurAjoutStage: IContratVPAjoutStage.Présentateur
+
 
 
     override fun onCreateView(
@@ -30,28 +38,39 @@ class VueAjoutStage : Fragment(), IContratVPAjoutStage.Vue {
     }
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
-        présentateurAjoutStage = PrésentateurAjoutStage(this)
+
+
+        val repository = StageRepository(requireContext())
+        présentateurAjoutStage = PrésentateurAjoutStage(repository , this)
 
         val btnPublier: Button = view.findViewById(R.id.btnPublier)
 
         btnPublier.setOnClickListener {
             val NomStage = view.findViewById<EditText>(R.id.NomStage).text.toString()
             val NomEntreprise = view.findViewById<EditText>(R.id.NomEntreprise).text.toString()
-            val logoEntreprise = view.findViewById<EditText>(R.id.logoEntreprise).text.toString()
+            //val logoEntreprise = view.findViewById<EditText>(R.id.logoEntreprise).text.toString()
+            val logo = repository.getImageResourceIdFromCompanyName(NomEntreprise)
             val Localisation = view.findViewById<EditText>(R.id.Localisation).text.toString()
             val Salaire = view.findViewById<EditText>(R.id.Salaire).text.toString()
             val Description = view.findViewById<EditText>(R.id.Description).text.toString()
             val taches = view.findViewById<EditText>(R.id.taches).text.toString()
             val competences = view.findViewById<EditText>(R.id.competences).text.toString()
             val modeStage = view.findViewById<EditText>(R.id.modeStage).text.toString()
-            présentateurAjoutStage.AjouterStage(NomStage, NomEntreprise, logoEntreprise.toInt(),Localisation,Salaire.toDouble(),Description,taches,competences,modeStage)
+
+
+            val stage = Stage(null, NomStage, NomEntreprise,logo,Localisation,Salaire.toDouble(),Description,taches,competences,modeStage)
+
+            (présentateurAjoutStage as PrésentateurAjoutStage).ajouterStage(stage)
         }
 
     }
 
 
 
-    override fun VoirlistesDeStages(stages: List<Stage>) {
+
+
+
+        override fun VoirlistesDeStages(stages: List<Stage>) {
         TODO("Not yet implemented")
     }
 
@@ -67,11 +86,12 @@ class VueAjoutStage : Fragment(), IContratVPAjoutStage.Vue {
             .show()
     }
 
-    override fun affichermessageCreationstageAvecSucces(stage: Stage) {
+    override fun affichermessageSucces() {
         AlertDialog.Builder(requireContext())
             .setTitle("Success")
-            .setMessage("Stage ajoute avec succees.")
+            .setMessage("Stage ajouté avec succees.")
             .setPositiveButton("OK", null)
-            .show()
-    }
+            .show()    }
+
+
 }

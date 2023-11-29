@@ -10,19 +10,20 @@ interface IContratVPAjoutStage {
             fun VoirlistesDeStages(stages: List<Stage>)
             fun afficherUnStage(stage: Stage)
             fun affichermessageErreur(message: String)
-            fun affichermessageCreationstageAvecSucces(stage: Stage)
+            fun affichermessageSucces()
+
         }
 
         interface Présentateur {
             fun VoirlistesDeStages()
-            fun AjouterStage(titreStage: String,
-                             nomEntreprise: String,
-                             logoEntreprise: Int,
-                             localisation: String,
-                             salaire: Double,
-                             descriptionPoste: String,
-                             taches: String,
-                             competences: String,
-                             modeStage: String,)
+//            fun AjouterStage(titreStage: String,
+//                             nomEntreprise: String,
+//                             logoEntreprise: Int,
+//                             localisation: String,
+//                             salaire: Double,
+//                             descriptionPoste: String,
+//                             taches: String,
+//                             competences: String,
+//                             modeStage: String,)
         }
     }
