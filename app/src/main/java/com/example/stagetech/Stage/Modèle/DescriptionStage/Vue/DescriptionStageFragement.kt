@@ -9,7 +9,6 @@ import android.widget.Button
 import android.widget.ImageView
 import android.widget.TextView
 import androidx.navigation.NavController
-import androidx.navigation.fragment.findNavController
 import com.example.stagetech.R
 import com.example.stagetech.Stage.Modèle.DescriptionStage.Modèle.DescriptionStageModèle
 import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
@@ -48,7 +47,7 @@ class DescriptionStageFragement : Fragment(), IDescriptionStage.Vue {
         modèle = DescriptionStageModèle(sourcedonnées())
         présentateur = DescriptionStagePrésentateur(this, modèle)
 
-        val stageId = arguments?.getInt("idStage") ?: -1
+        val stageId = arguments?.getString("idStage") ?: -1
 
 
         idStage = view.findViewById(R.id.idStage)
@@ -63,11 +62,11 @@ class DescriptionStageFragement : Fragment(), IDescriptionStage.Vue {
         modeStage = view.findViewById(R.id.modeStage)
 
 
-        présentateur.loadStageDetails(stageId)
+        présentateur.loadStageDetails(stageId.toString())
 
         val buttonPostuler: Button = view?.findViewById(R.id.buttonPostuler)!!
         buttonPostuler.setOnClickListener {
-            présentateur.onPostulerClicked(stageId)
+            présentateur.onPostulerClicked(stageId.toString())
         }
 
 
@@ -78,7 +77,7 @@ class DescriptionStageFragement : Fragment(), IDescriptionStage.Vue {
     override fun showStageDetails(stage: Stage) {
         titreStage.text = stage.titreStage
         logoEntreprise.setImageResource(stage.logoEntreprise)
-        nomEntreprise.text = stage.nomEntreprise?.nomEntreprise
+        nomEntreprise.text = stage.nomEntreprise
         address.text = stage.localisation
         salaire.text = stage.salaire.toString()
         DescriptionPoste.text = stage.descriptionPoste
@@ -95,11 +94,11 @@ class DescriptionStageFragement : Fragment(), IDescriptionStage.Vue {
 
     override fun afficherDetailsStage(offreStage: Stage) {
         val bundle = Bundle()
-        bundle.putInt("stageId", offreStage.idStage)
+        bundle.putString("stageId", offreStage.idStage)
         navControlleur.navigate(R.id.action_pageRechercheStageFragment_to_DescriptionStageFragement, bundle)
     }
 
-    override fun afficherPageCandidature(stageId: Int) {
+    override fun afficherPageCandidature(stageId: String) {
         TODO("Not yet implemented")
     }
 

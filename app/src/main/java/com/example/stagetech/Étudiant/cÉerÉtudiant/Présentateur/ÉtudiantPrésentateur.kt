@@ -2,8 +2,12 @@ package com.example.stagetech.Étudiant.cÉerÉtudiant.Présentateur
 
 import com.example.stagetech.Entité.Étudiant
 import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
+import com.google.firebase.database.DatabaseReference
+import com.google.firebase.database.FirebaseDatabase
 
 class ÉtudiantPrésentateur (private val vue: IÉtudiant.Vue): IÉtudiant.Présentateur {
+
+    private val dbRéf: DatabaseReference = FirebaseDatabase.getInstance().getReference("étudiants")
 
     private val étudiants = mutableListOf<Étudiant>()
     override fun VoirÉtudiants() {
@@ -25,10 +29,19 @@ class ÉtudiantPrésentateur (private val vue: IÉtudiant.Vue): IÉtudiant.Prés
         mesApplication: MutableList<Stage>,
         stagesEnregistrés: MutableList<Stage>
     ) {
-        val étudiant = Étudiant(étudiants.size + 1, nom, prénom, description, courriel, adresse, collège, spécialité, disponibilité, bulletinScolaire, Cv,mesApplication, stagesEnregistrés )
-        étudiants.add(étudiant)
-        vue.VoirÉtudiants(étudiants)
-        étudiants.add(étudiant)
+        val idÉtudiant = dbRéf.push().key!!
+        val étudiant = Étudiant(idÉtudiant, nom, prénom, description, courriel, adresse, collège, spécialité, disponibilité, bulletinScolaire, Cv,mesApplication, stagesEnregistrés )
+//        étudiants.add(étudiant)
+//
+
+        dbRéf.child(idÉtudiant).setValue(étudiant)
+            .addOnSuccessListener {
+                vue.affichermessageCreationcompteAvecSucces(étudiant)
+            }
+            .addOnFailureListener {
+                vue.affichermessageErreur("Erreur: ${it.message}")
+            }
+
     }
 
     override fun CreerCompteÉtudiant( nom: String,
@@ -39,10 +52,10 @@ class ÉtudiantPrésentateur (private val vue: IÉtudiant.Vue): IÉtudiant.Prés
             vue.affichermessageErreur("Veulliez remplir toutes les champs.")
             return
         }
-
+        val id_Étudiant = dbRéf.push().key!!
         // Create a new student object
         val étudiant = Étudiant(
-            idÉtudiant = étudiants.size + 1,
+            idÉtudiant =id_Étudiant,
             nom = nom,
             prénom = prénom,
             description = "",
@@ -54,11 +67,17 @@ class ÉtudiantPrésentateur (private val vue: IÉtudiant.Vue): IÉtudiant.Prés
             bulletinScolaire = "",
             Cv = "",
             )
-        vue.affichermessageSucces()
+        dbRéf.child(id_Étudiant).setValue(étudiant)
+            .addOnSuccessListener {
+                vue.affichermessageCreationcompteAvecSucces(étudiant)
+            }
+            .addOnFailureListener {
+                vue.affichermessageErreur("Erreur: ${it.message}")
+            }
 
     }
 
-    override fun supprimerÉtudiant(idÉtudiant: Int) {
+    override fun supprimerÉtudiant(idÉtudiant: String) {
         val étudiantSupprimer = étudiants.find { it.idÉtudiant == idÉtudiant }
         if (étudiantSupprimer != null) {
             étudiants.remove(étudiantSupprimer)

@@ -1,5 +1,6 @@
 package com.example.stagetech.Stage.Modèle.AjoutDeStage
 
+import android.app.AlertDialog
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
@@ -8,18 +9,16 @@ import android.widget.Button
 import android.widget.EditText
 import android.widget.Toast
 import androidx.fragment.app.Fragment
+import com.example.stagetech.Entité.Étudiant
 import com.example.stagetech.R
+import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
+import com.example.stagetech.Étudiant.cÉerÉtudiant.Présentateur.ÉtudiantPrésentateur
+import com.google.firebase.database.DatabaseReference
 
-class VueAjoutStage : Fragment(), IContratVPAjoutStage.IVueAjoutStage {
+class VueAjoutStage : Fragment(), IContratVPAjoutStage.Vue {
 
-    private lateinit var présentateur: IContratVPAjoutStage.IPresentateurAjoutStage
-    private lateinit var NomEntreprise: EditText
-    private lateinit var NomStage: EditText
-    private lateinit var Localisation: EditText
-    private lateinit var Salaire: EditText
-    private lateinit var Description: EditText
-    private lateinit var stageId: EditText
-    private lateinit var btnPublier: Button
+    private lateinit var présentateurAjoutStage: IContratVPAjoutStage.Présentateur
+
 
     override fun onCreateView(
         inflater: LayoutInflater, container: ViewGroup?,
@@ -31,30 +30,48 @@ class VueAjoutStage : Fragment(), IContratVPAjoutStage.IVueAjoutStage {
     }
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
-        présentateur = PrésentateurAjoutStage(this)
-        stageId= view.findViewById(R.id.stageId)
-        NomEntreprise = view.findViewById(R.id.NomEntreprise)
-        NomStage = view.findViewById(R.id.NomStage)
-        Localisation = view.findViewById(R.id.Localisation)
-        Salaire = view.findViewById(R.id.Salaire)
-        Description = view.findViewById(R.id.Description)
-        btnPublier = view.findViewById(R.id.btnPublier)
+        présentateurAjoutStage = PrésentateurAjoutStage(this)
 
+        val btnPublier: Button = view.findViewById(R.id.btnPublier)
 
-//        btnPublier.setOnClickListener {
-//            val stage = Stage(
-//                stageId.text,
-//                NomEntreprise.text.toString(),
-//                NomStage.text.toString(),
-//                Localisation.text.toString(),
-//                Salaire.text.toString(),
-//                Description.text.toString(),
-//            )
-//            présentateur.publierStage(stage)
-//        }
+        btnPublier.setOnClickListener {
+            val NomStage = view.findViewById<EditText>(R.id.NomStage).text.toString()
+            val NomEntreprise = view.findViewById<EditText>(R.id.NomEntreprise).text.toString()
+            val logoEntreprise = view.findViewById<EditText>(R.id.logoEntreprise).text.toString()
+            val Localisation = view.findViewById<EditText>(R.id.Localisation).text.toString()
+            val Salaire = view.findViewById<EditText>(R.id.Salaire).text.toString()
+            val Description = view.findViewById<EditText>(R.id.Description).text.toString()
+            val taches = view.findViewById<EditText>(R.id.taches).text.toString()
+            val competences = view.findViewById<EditText>(R.id.competences).text.toString()
+            val modeStage = view.findViewById<EditText>(R.id.modeStage).text.toString()
+            présentateurAjoutStage.AjouterStage(NomStage, NomEntreprise, logoEntreprise.toInt(),Localisation,Salaire.toDouble(),Description,taches,competences,modeStage)
+        }
+
     }
 
-    override fun afficherConfirmation() {
-        Toast.makeText(requireContext(), "Offre de Stage publiée", Toast.LENGTH_SHORT).show()
+
+
+    override fun VoirlistesDeStages(stages: List<Stage>) {
+        TODO("Not yet implemented")
+    }
+
+    override fun afficherUnStage(stage: Stage) {
+        TODO("Not yet implemented")
+    }
+
+    override fun affichermessageErreur(message: String) {
+        AlertDialog.Builder(requireContext())
+            .setTitle("Erreur")
+            .setMessage("Erreur, Champs vide ou incorrect!!")
+            .setNegativeButton("OK", null)
+            .show()
+    }
+
+    override fun affichermessageCreationstageAvecSucces(stage: Stage) {
+        AlertDialog.Builder(requireContext())
+            .setTitle("Success")
+            .setMessage("Stage ajoute avec succees.")
+            .setPositiveButton("OK", null)
+            .show()
     }
 }

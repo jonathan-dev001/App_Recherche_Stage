@@ -36,7 +36,7 @@ class UnStageAdaptateur (var maList: List<Stage>,
     override fun onBindViewHolder(holder: StageViewHolder, position: Int) {
         holder.logoEntreprise.setImageResource(maList[position].logoEntreprise)
         holder.titreStage.text = maList[position].titreStage
-        holder.nomEntreprise.text = maList[position].nomEntreprise?.nomEntreprise
+        holder.nomEntreprise.text = maList[position].nomEntreprise
         holder.address.text = maList[position].localisation
         holder.modeStage.text = maList[position].modeStage
         holder.buttonVoirPlus = holder.itemView.findViewById(R.id.buttonVoirPlus)

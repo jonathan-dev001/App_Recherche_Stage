@@ -3,9 +3,10 @@ package com.example.stagetech.Stage.Modèle.RechercheStage.Modèle
 import com.example.stagetech.Entité.Entreprise
 
 data class Stage (
-    val idStage: Int,
+    val idStage: String,
     val titreStage: String,
-    val nomEntreprise: Entreprise?,
+    //val nomEntreprise: Entreprise?,
+    val nomEntreprise: String,
     val logoEntreprise: Int,
     val localisation: String,
     val salaire: Double,

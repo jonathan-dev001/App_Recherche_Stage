@@ -52,7 +52,7 @@ class PageRechercheStageFragment : Fragment(), ITrouverStagePresentateur.Vue {
     override fun afficherDetailsStage(offreStage: Stage) {
 
         val bundle = Bundle()
-        bundle.putInt("idStage", offreStage.idStage)
+        bundle.putString("idStage", offreStage.idStage)
 
        findNavController().navigate(R.id.DescriptionStageFragement, bundle)
     }

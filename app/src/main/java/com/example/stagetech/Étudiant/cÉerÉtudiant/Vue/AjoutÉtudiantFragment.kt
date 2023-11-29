@@ -9,6 +9,7 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.Button
 import android.widget.EditText
+import android.widget.Toast
 import com.example.stagetech.Entité.Étudiant
 import com.example.stagetech.R
 import com.example.stagetech.Stage.Modèle.DescriptionStage.Modèle.DescriptionStageModèle
@@ -17,12 +18,15 @@ import com.example.stagetech.Stage.Modèle.DescriptionStage.pésentateur.IDescri
 import com.example.stagetech.sourceDeDonnées.sourcedonnées
 import com.example.stagetech.Étudiant.cÉerÉtudiant.Présentateur.IÉtudiant
 import com.example.stagetech.Étudiant.cÉerÉtudiant.Présentateur.ÉtudiantPrésentateur
+import com.google.firebase.database.DatabaseReference
+import com.google.firebase.database.FirebaseDatabase
 
 
 class AjoutÉtudiantFragment : Fragment(), IÉtudiant.Vue {
 
 
     private lateinit var présentateurÉtudiant: IÉtudiant.Présentateur
+    private lateinit var dbRef: DatabaseReference
     //private lateinit var modèle: ÉtudiantModèle
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -37,7 +41,6 @@ class AjoutÉtudiantFragment : Fragment(), IÉtudiant.Vue {
         val view = inflater.inflate(R.layout.fragment_ajoutetudiant, container, false)
 //        modèle = ÉtudiantModèle(sourcedonnées())
 //        présentateur = ÉtudiantPrésentateur(this, modèle)
-        présentateurÉtudiant = ÉtudiantPrésentateur(this)
 
         return view
     }
@@ -45,8 +48,8 @@ class AjoutÉtudiantFragment : Fragment(), IÉtudiant.Vue {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+        présentateurÉtudiant = ÉtudiantPrésentateur(this)
 
-        présentateurÉtudiant.VoirÉtudiants()
         val ajouterEtudiant: Button = view.findViewById(R.id.btnAjouterEtudiant)
 
         ajouterEtudiant.setOnClickListener {
@@ -55,6 +58,7 @@ class AjoutÉtudiantFragment : Fragment(), IÉtudiant.Vue {
             val courriel = view.findViewById<EditText>(R.id.editTextEmail).text.toString()
             présentateurÉtudiant.CreerCompteÉtudiant(nom, prenom, courriel)
         }
+
 
 
     }
@@ -98,8 +102,12 @@ class AjoutÉtudiantFragment : Fragment(), IÉtudiant.Vue {
 
 
 override fun affichermessageErreur(message: String) {
-        Log.e("Erreur", message)
-    }
+    AlertDialog.Builder(requireContext())
+        .setTitle("Erreur")
+        .setMessage("Erreur, Champs vide ou incorrect!!")
+        .setNegativeButton("OK", null)
+        .show()
+}
 
     override fun affichermessageSucces() {
         AlertDialog.Builder(requireContext())
@@ -107,4 +115,10 @@ override fun affichermessageErreur(message: String) {
             .setMessage("Account created successfully.")
             .setPositiveButton("OK", null)
             .show()    }
+
+    override fun affichermessageCreationcompteAvecSucces(étudiant: Étudiant) {
+        Toast.makeText(context, "Creation de compte avec success!", Toast.LENGTH_SHORT).show()
+    }
+
+
 }

@@ -11,6 +11,7 @@ interface IÉtudiant {
         fun afficherUnÉtudiant(étudiant: Étudiant)
         fun affichermessageErreur(message: String)
         fun affichermessageSucces()
+        fun affichermessageCreationcompteAvecSucces(étudiant: Étudiant)
 
 //        val idÉtudiant: Int,
 //        val nom: String,
@@ -44,7 +45,7 @@ interface IÉtudiant {
                             stagesEnregistrés : MutableList<Stage>
                             )
 
-        fun supprimerÉtudiant(IdÉtudiant: Int)
+        fun supprimerÉtudiant(IdÉtudiant: String)
         fun modifierÉtudiant(étudiant: Étudiant)
         fun CreerCompteÉtudiant(nom: String, prénom: String, description: String)
 
