@@ -52,4 +52,18 @@
         android:name="com.example.stagetech.Entreprise.CréerEntreprise.VoirCandidature.Vue.VoirCandidature"
         android:label="fragment_voir_candidature"
         tools:layout="@layout/fragment_voir_candidature" />
+    <fragment
+        android:id="@+id/vueMesStagesCréés"
+        android:name="com.example.stagetech.Entreprise.OffresCréées.VueMesStagesCréés"
+        android:label="VueMesStagesCréés"
+        tools:layout="@layout/fragment_mes_offres_creer" />
+    <fragment
+        android:id="@+id/vueProfilEntreprise"
+        android:name="com.example.stagetech.Entreprise.ProfilEntreprise.VueProfilEntreprise"
+        android:label="VueProfilEntreprise"
+        tools:layout="@layout/fragment_profil_entreprise">
+        <action
+            android:id="@+id/action_vueProfilEntreprise_to_vueMesStagesCréés"
+            app:destination="@id/vueMesStagesCréés" />
+    </fragment>
 </navigation>

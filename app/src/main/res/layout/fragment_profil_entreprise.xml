@@ -1,0 +1,82 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:ignore="ExtraText">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Profil"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"/>
+    <TextView
+        android:id="@+id/ProfilNomEntreprise"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nom de l'entreprise:"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/DescriptionEntreprise"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Description de l'entreprise"
+        android:textSize="16sp"
+        android:hint="Description du stage"
+        android:inputType="textMultiLine"
+        android:lines="2" />
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/ProfilNombreEmployés"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nombre d'employés : "
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/EmailHR"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Email de contact HR : "
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/SiteWeb"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Site Web : "
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/Adresse"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Adresse : "
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"/>
+
+
+    <Button
+        android:id="@+id/btnVoirStages"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Voir les stages créés" />
+
+    <Button
+        android:id="@+id/btnModifier"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enregister les modifications" />
+</LinearLayout>

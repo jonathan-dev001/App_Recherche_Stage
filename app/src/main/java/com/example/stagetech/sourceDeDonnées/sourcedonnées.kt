@@ -7,7 +7,7 @@ import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
 import com.example.stagetech.R
 
 class sourcedonnées {
-
+    private var listestagesCréés: MutableList<Stage> = mutableListOf()
     private val listesDeStage: MutableList<Stage> = mutableListOf()
     private val listesDEntreprises: MutableList<Entreprise> = mutableListOf()
     private val listesDEtudiants: MutableList<Étudiant> = mutableListOf()
@@ -179,12 +179,15 @@ class sourcedonnées {
     }
 
 
-    // Méthode pour obtenir une offre de stage par ID
+
     fun getOffreStageById(id: Int): Stage? {
         return listesDeStage.find { it.idStage == id }
     }
 
-    private fun getEntrepriseById(id: Int): Entreprise? {
+    fun getStagesCréésParEntreprise(idEntreprise: Int): List<Stage> {
+        return listestagesCréés.filter { it.nomEntreprise?.idEntreprise == idEntreprise }
+    }
+    fun getEntrepriseById(id: Int): Entreprise? {
         return listesDEntreprises.find { it.idEntreprise == id }
     }
 
