@@ -78,6 +78,11 @@ class VueÉtudiant : Fragment() {
          //   navControlleur.navigate(R.id.action_vueÉtudiant_to_vueAjoutStage)
         })
 
+        val boutonVoirCandidat = activity?.findViewById<Button>(R.id.voirCandidat)
+        boutonVoirCandidat?.setOnClickListener(View.OnClickListener {
+            navControlleur.navigate(R.id.action_vueÉtudiant_to_voirCandidature)
+        })
+
         val CreerUnProfileEntreprise = activity?.findViewById<Button>(R.id.CreerUnProfileEntreprise)
         CreerUnProfileEntreprise?.setOnClickListener(View.OnClickListener {
           //  navControlleur.navigate(R.id.action_vueÉtudiant_to_descriptionTravail)

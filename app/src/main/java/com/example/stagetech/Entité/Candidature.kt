@@ -7,4 +7,6 @@ class Candidature (
     val cv: String,
     val relevé_notes: String,
     val état : String
-)
+) {
+
+}

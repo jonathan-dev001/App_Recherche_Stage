@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/NomCandidat"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="nom de candidat" />
+
+            <TextView
+                android:id="@+id/prenomCandidat"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="prenom de candidat" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/cvCandidat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="etudiant cv" />
+
+        <TextView
+            android:id="@+id/bulletinCandidat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="bulletin de note" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnAccepter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Accepter" />
+
+            <Button
+                android:id="@+id/btnRefuser"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Refuser" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -19,6 +19,9 @@
         <action
             android:id="@+id/action_vueÉtudiant_to_ajoutÉtudiantFragment"
             app:destination="@id/ajoutÉtudiantFragment" />
+        <action
+            android:id="@+id/action_vueÉtudiant_to_voirCandidature"
+            app:destination="@id/voirCandidature" />
     </fragment>
     <fragment
         android:id="@+id/pageRechercheStageFragment"
@@ -44,4 +47,9 @@
         android:name="com.example.stagetech.Étudiant.cÉerÉtudiant.Vue.AjoutÉtudiantFragment"
         android:label="fragment_ajoutetudiant"
         tools:layout="@layout/fragment_ajoutetudiant" />
+    <fragment
+        android:id="@+id/voirCandidature"
+        android:name="com.example.stagetech.Entreprise.CréerEntreprise.VoirCandidature.Vue.VoirCandidature"
+        android:label="fragment_voir_candidature"
+        tools:layout="@layout/fragment_voir_candidature" />
 </navigation>
