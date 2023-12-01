@@ -40,7 +40,7 @@
                     android:layout_alignParentEnd="true"
                     android:layout_centerVertical="true"
                     android:layout_marginEnd="0dp"
-                    android:text="Creation du compte"
+                    android:text="Creation du compte Etudiant"
                     android:textColor="@color/whiteTextColor" />
 
             </RelativeLayout>

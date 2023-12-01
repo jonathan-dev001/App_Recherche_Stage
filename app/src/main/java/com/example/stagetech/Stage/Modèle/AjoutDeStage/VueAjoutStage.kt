@@ -15,7 +15,10 @@ import android.widget.Button
 import android.widget.EditText
 import android.widget.ImageView
 import android.widget.Toast
+import androidx.activity.OnBackPressedCallback
 import androidx.fragment.app.Fragment
+import androidx.navigation.Navigation.findNavController
+import androidx.navigation.fragment.findNavController
 import com.example.stagetech.Entité.Étudiant
 import com.example.stagetech.R
 import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
@@ -26,13 +29,12 @@ class VueAjoutStage : Fragment(), IContratVPAjoutStage.Vue {
 
     private lateinit var présentateurAjoutStage: IContratVPAjoutStage.Présentateur
 
-
-
     override fun onCreateView(
         inflater: LayoutInflater, container: ViewGroup?,
         savedInstanceState: Bundle?
     ): View? {
         // Inflate the layout for this fragment
+        setupOnBackPressedCallback()
 
         return inflater.inflate(R.layout.fragment_ajout_stage, container, false)
     }
@@ -49,7 +51,7 @@ class VueAjoutStage : Fragment(), IContratVPAjoutStage.Vue {
             val NomStage = view.findViewById<EditText>(R.id.NomStage).text.toString()
             val NomEntreprise = view.findViewById<EditText>(R.id.NomEntreprise).text.toString()
             //val logoEntreprise = view.findViewById<EditText>(R.id.logoEntreprise).text.toString()
-            val logo = repository.getImageResourceIdFromCompanyName(NomEntreprise)
+            val logoEntreprise = repository.getImageResourceIdFromCompanyName(NomEntreprise)
             val Localisation = view.findViewById<EditText>(R.id.Localisation).text.toString()
             val Salaire = view.findViewById<EditText>(R.id.Salaire).text.toString()
             val Description = view.findViewById<EditText>(R.id.Description).text.toString()
@@ -58,17 +60,12 @@ class VueAjoutStage : Fragment(), IContratVPAjoutStage.Vue {
             val modeStage = view.findViewById<EditText>(R.id.modeStage).text.toString()
 
 
-            val stage = Stage(null, NomStage, NomEntreprise,logo,Localisation,Salaire.toDouble(),Description,taches,competences,modeStage)
+            val stage = Stage(null, NomStage, NomEntreprise,logoEntreprise,Localisation,Salaire.toDouble(),Description,taches,competences,modeStage)
 
             (présentateurAjoutStage as PrésentateurAjoutStage).ajouterStage(stage)
         }
 
     }
-
-
-
-
-
 
         override fun VoirlistesDeStages(stages: List<Stage>) {
         TODO("Not yet implemented")
@@ -81,7 +78,7 @@ class VueAjoutStage : Fragment(), IContratVPAjoutStage.Vue {
     override fun affichermessageErreur(message: String) {
         AlertDialog.Builder(requireContext())
             .setTitle("Erreur")
-            .setMessage("Erreur, Champs vide ou incorrect!!")
+            .setMessage("Erreur, Champs vide ou valeur incorrect!!")
             .setNegativeButton("OK", null)
             .show()
     }
@@ -93,5 +90,21 @@ class VueAjoutStage : Fragment(), IContratVPAjoutStage.Vue {
             .setPositiveButton("OK", null)
             .show()    }
 
+    private fun setupOnBackPressedCallback() {
+        val callback = object : OnBackPressedCallback(true) {
+            override fun handleOnBackPressed() {
 
+                navigateUpOrCustomLogic()
+            }
+        }
+
+        requireActivity().onBackPressedDispatcher.addCallback(viewLifecycleOwner, callback)
+    }
+
+    private fun navigateUpOrCustomLogic() {
+        if (!findNavController().navigateUp()) {
+
+            requireActivity().finish()
+        }
+    }
 }

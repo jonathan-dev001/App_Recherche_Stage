@@ -3,13 +3,14 @@ package com.example.stagetech.sourceDeDonnées
 import android.content.Context
 import android.database.sqlite.SQLiteDatabase
 import android.database.sqlite.SQLiteOpenHelper
+import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
 
 class SQLiteHelper (context: Context) :
     SQLiteOpenHelper(context, DATABASE_NAME, null, DATABASE_VERSION) {
 
     companion object {
         private const val DATABASE_NAME = "stageTech"
-        private const val DATABASE_VERSION = 2
+        private const val DATABASE_VERSION = 4
 
     }
     object étudiants {
@@ -106,4 +107,7 @@ class SQLiteHelper (context: Context) :
         db?.execSQL("DROP TABLE IF EXISTS ${stages.TABLE_NAME}")
         db?.execSQL("DROP TABLE IF EXISTS ${entreprises.TABLE_NAME}")
         onCreate(db)    }
+
+
+
 }

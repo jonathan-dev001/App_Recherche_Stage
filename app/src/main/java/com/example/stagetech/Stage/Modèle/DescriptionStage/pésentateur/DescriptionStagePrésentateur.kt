@@ -1,10 +1,12 @@
 package com.example.stagetech.Stage.Modèle.DescriptionStage.pésentateur
 
+import android.util.Log
 import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
+import com.example.stagetech.sourceDeDonnées.StageRepository
 
 class DescriptionStagePrésentateur (
     private val vue : IDescriptionStage.Vue,
-    private val modèle: IDescriptionStage.Modèle
+    private val modèle: StageRepository
     ): IDescriptionStage.Présentateur {
 
 
@@ -22,7 +24,8 @@ class DescriptionStagePrésentateur (
     }
 
     override fun onPostulerClicked(stageId: Int?) {
-        vue.afficherPageCandidature(stageId)
+        Log.INFO
     }
+
 
 }

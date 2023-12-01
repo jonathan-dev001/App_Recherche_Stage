@@ -8,32 +8,30 @@
     tools:context=".Étudiant.Vue.VueÉtudiant">
 
 
-
     <TextView
         android:id="@+id/accueilProfile"
         style="@style/TextAppearance.Widget.AppCompat.Toolbar.Title"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="236dp"
+        android:layout_marginTop="184dp"
         android:text="bienvenue"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        tools:ignore="MissingConstraints"
-
-        />
+        tools:ignore="MissingConstraints"/>
 
     <Button
         android:id="@+id/btnTrouverStage"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginTop="17dp"
         android:text="Trouver un stage"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintHorizontal_bias="0.515"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/accueilProfile"
-        app:layout_constraintVertical_bias="0.203" />
+        app:layout_constraintTop_toBottomOf="@+id/btnAccueilApp"
+        app:layout_constraintVertical_bias="0.005" />
 
     <Button
         android:id="@+id/btnCreationStage"
@@ -72,5 +70,15 @@
         app:layout_constraintTop_toBottomOf="@+id/CreerUnProfileEntreprise"
         app:layout_constraintVertical_bias="0.062" />
 
-
+    <Button
+        android:id="@+id/btnAccueilApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Accueil App"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.53"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/accueilProfile"
+        app:layout_constraintVertical_bias="0.05" />
 </androidx.constraintlayout.widget.ConstraintLayout>

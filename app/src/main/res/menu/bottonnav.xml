@@ -3,7 +3,7 @@
 
 
     <item android:title="Home"
-        android:id="@+id/vueÉtudiant"
+        android:id="@+id/accueilApp"
         android:icon="@drawable/baseline_home_24"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -12,11 +12,17 @@
         android:id="@+id/pageRechercheStageFragment"
         android:icon="@drawable/baseline_find_in_page_24"/>
 
-    <!--    <item android:title="Profile"-->
-<!--        android:id="@+id/pageRechercheStageFragment"-->
-<!--        android:icon="@drawable/baseline_account_circle_24"/>-->
+        <item android:title="Profile"
+        android:id="@+id/ajoutÉtudiantFragment"
+        android:icon="@drawable/baseline_account_circle_24"/>
+    <item android:title="Ajout de Stage"
+        android:id="@+id/vueAjoutStage"
+        android:icon="@drawable/sharp_add_card_24"/>
+    <item android:title="Mes stages"
+        android:id="@+id/VueStagesSauvegardes"
+        android:icon="@drawable/baseline_bookmark_added_24"/>
 <!--    <item android:title="Autres"-->
-<!--        android:id="@+id/pageRechercheStageFragment"-->
+<!--        android:id="@+id/vueÉtudiant"-->
 <!--        android:icon="@drawable/baseline_folder_24"/>-->
 
 </menu>

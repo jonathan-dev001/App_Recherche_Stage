@@ -20,6 +20,7 @@ import com.google.android.material.bottomnavigation.BottomNavigationView
 
 import androidx.activity.ComponentActivity
 import androidx.appcompat.app.AppCompatActivity
+import androidx.navigation.findNavController
 
 import androidx.navigation.ui.NavigationUI.setupWithNavController
 import androidx.navigation.ui.setupWithNavController
@@ -51,8 +52,10 @@ class VueÉtudiant : Fragment() {
         super.onViewCreated(view, savedInstanceState)
 
 
+            navControlleur = view.findNavController()
 
-        navControlleur = Navigation.findNavController( view )
+
+     //   navControlleur = Navigation.findNavController( view )
 
         val buttonTrouverunStage = activity?.findViewById<Button>(R.id.btnTrouverStage)
         buttonTrouverunStage?.setOnClickListener( View.OnClickListener {
@@ -78,6 +81,13 @@ class VueÉtudiant : Fragment() {
         CreerUnProfileEntreprise?.setOnClickListener(View.OnClickListener {
           //  navControlleur.navigate(R.id.action_vueÉtudiant_to_descriptionTravail)
         })
+        val btnAccueilApp = activity?.findViewById<Button>(R.id.btnAccueilApp)
+
+        btnAccueilApp?.setOnClickListener(View.OnClickListener {
+            navControlleur.navigate(R.id.action_vueÉtudiant_to_accueilApp)
+        })
+
+
 
 
     }

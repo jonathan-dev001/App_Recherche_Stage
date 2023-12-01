@@ -45,7 +45,7 @@
             android:layout_width="77dp"
             android:layout_height="81dp"
             android:scaleType="centerCrop"
-            android:src="@drawable/cwp" />
+            android:src="@drawable/default_logo" />
 
 
         <TextView

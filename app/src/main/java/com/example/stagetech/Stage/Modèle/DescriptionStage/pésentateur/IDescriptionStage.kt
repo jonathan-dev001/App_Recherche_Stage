@@ -7,7 +7,6 @@ interface IDescriptionStage {
         fun showStageDetails(stage: Stage)
         fun showStageNotFound()
         fun afficherDetailsStage(offreStage: Stage)
-        fun afficherPageCandidature(stageId: Int?)
     }
 
     interface Présentateur {

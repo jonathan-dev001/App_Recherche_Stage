@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/nav_graph"
-    app:startDestination="@id/vueÉtudiant">
+    app:startDestination="@id/pageRechercheStageFragment">
 
     <fragment
         android:id="@+id/vueÉtudiant"
@@ -19,6 +19,26 @@
         <action
             android:id="@+id/action_vueÉtudiant_to_ajoutÉtudiantFragment"
             app:destination="@id/ajoutÉtudiantFragment" />
+        <action
+            android:id="@+id/action_vueÉtudiant_to_accueilApp"
+            app:destination="@id/accueilApp" />
+        <action
+            android:id="@+id/action_vueÉtudiant_pop"
+            app:popUpTo="@id/vueÉtudiant"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_vueÉtudiant_to_accueilApp2"
+            app:destination="@id/accueilApp" />
+        <action
+            android:id="@+id/action_vueÉtudiant_to_vueStagesSauvegardes"
+            app:destination="@id/vueStagesSauvegardes" />
+        <action
+            android:id="@+id/action_vueÉtudiant_to_vueStagesSauvegardes2"
+            app:destination="@id/vueStagesSauvegardes" />
+        <action
+            android:id="@+id/action_vueÉtudiant_to_vueStagesSauvegardes3"
+            app:destination="@id/vueStagesSauvegardes" />
+
     </fragment>
     <fragment
         android:id="@+id/pageRechercheStageFragment"
@@ -28,20 +48,208 @@
         <action
             android:id="@+id/action_pageRechercheStageFragment_to_DescriptionStageFragement"
             app:destination="@id/DescriptionStageFragement" />
+        <action
+            android:id="@+id/action_pageRechercheStageFragment_pop"
+            app:popUpTo="@id/pageRechercheStageFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_pageRechercheStageFragment_to_vueAjoutStage"
+            app:destination="@id/vueAjoutStage" />
+        <action
+            android:id="@+id/action_pageRechercheStageFragment_to_vueÉtudiant"
+            app:destination="@id/vueÉtudiant" />
+        <action
+            android:id="@+id/action_pageRechercheStageFragment_to_accueilApp"
+            app:destination="@id/accueilApp" />
+        <action
+            android:id="@+id/action_pageRechercheStageFragment_to_vueStagesSauvegardes"
+            app:destination="@id/vueStagesSauvegardes" />
+        <action
+            android:id="@+id/action_pageRechercheStageFragment_to_vueStagesSauvegardes2"
+            app:destination="@id/vueStagesSauvegardes" />
+        <action
+            android:id="@+id/action_pageRechercheStageFragment_to_accueilApp2"
+            app:destination="@id/accueilApp" />
+        <action
+            android:id="@+id/action_pageRechercheStageFragment_to_vueStagesSauvegardes3"
+            app:destination="@id/vueStagesSauvegardes" />
+        <action
+            android:id="@+id/action_pageRechercheStageFragment_to_vueAjoutStage2"
+            app:destination="@id/vueAjoutStage" />
+        <action
+            android:id="@+id/action_pageRechercheStageFragment_to_vueStagesSauvegardes4"
+            app:destination="@id/vueStagesSauvegardes" />
+
 
     </fragment>
     <fragment
         android:id="@+id/DescriptionStageFragement"
         android:name="com.example.stagetech.Stage.Modèle.DescriptionStage.Vue.DescriptionStageFragement"
         android:label="fragment_description_stage"
-        tools:layout="@layout/fragment_description_stage" />
+        tools:layout="@layout/fragment_description_stage" >
+        <action
+            android:id="@+id/action_DescriptionStageFragement_pop"
+            app:popUpTo="@id/DescriptionStageFragement"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_DescriptionStageFragement_to_pageRechercheStageFragment"
+            app:destination="@id/pageRechercheStageFragment" />
+    </fragment>
     <fragment
         android:id="@+id/vueAjoutStage"
         android:name="com.example.stagetech.Stage.Modèle.AjoutDeStage.VueAjoutStage"
-        android:label="VueAjoutStage" />
+        android:label="VueAjoutStage" >
+
+        <action
+            android:id="@+id/action_vueAjoutStage_pop"
+            app:popUpTo="@id/vueAjoutStage"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_vueAjoutStage_to_vueÉtudiant"
+            app:destination="@id/vueÉtudiant" />
+        <action
+            android:id="@+id/action_vueAjoutStage_to_ajoutÉtudiantFragment"
+            app:destination="@id/ajoutÉtudiantFragment" />
+        <action
+            android:id="@+id/action_vueAjoutStage_to_pageRechercheStageFragment"
+            app:destination="@id/pageRechercheStageFragment" />
+        <action
+            android:id="@+id/action_vueAjoutStage_to_accueilApp"
+            app:destination="@id/accueilApp" />
+        <action
+            android:id="@+id/action_vueAjoutStage_to_vueStagesSauvegardes"
+            app:destination="@id/vueStagesSauvegardes" />
+        <action
+            android:id="@+id/action_vueAjoutStage_to_accueilApp2"
+            app:destination="@id/accueilApp" />
+        <action
+            android:id="@+id/action_vueAjoutStage_to_pageRechercheStageFragment2"
+            app:destination="@id/pageRechercheStageFragment" />
+        <action
+            android:id="@+id/action_vueAjoutStage_to_vueStagesSauvegardes2"
+            app:destination="@id/vueStagesSauvegardes" />
+    </fragment>
     <fragment
         android:id="@+id/ajoutÉtudiantFragment"
         android:name="com.example.stagetech.Étudiant.cÉerÉtudiant.Vue.AjoutÉtudiantFragment"
         android:label="fragment_ajoutetudiant"
-        tools:layout="@layout/fragment_ajoutetudiant" />
+        tools:layout="@layout/fragment_ajoutetudiant" >
+
+        <action
+            android:id="@+id/action_ajoutÉtudiantFragment_pop"
+            app:popUpTo="@id/ajoutÉtudiantFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_ajoutÉtudiantFragment_to_vueÉtudiant"
+            app:destination="@id/vueÉtudiant" />
+        <action
+            android:id="@+id/action_ajoutÉtudiantFragment_to_vueAjoutStage"
+            app:destination="@id/vueAjoutStage" />
+        <action
+            android:id="@+id/action_ajoutÉtudiantFragment_to_accueilApp"
+            app:destination="@id/accueilApp" />
+        <action
+            android:id="@+id/action_ajoutÉtudiantFragment_to_vueStagesSauvegardes"
+            app:destination="@id/vueStagesSauvegardes" />
+        <action
+            android:id="@+id/action_ajoutÉtudiantFragment_to_accueilApp2"
+            app:destination="@id/accueilApp" />
+        <action
+            android:id="@+id/action_ajoutÉtudiantFragment_to_vueAjoutStage2"
+            app:destination="@id/vueAjoutStage" />
+        <action
+            android:id="@+id/action_ajoutÉtudiantFragment_to_vueStagesSauvegardes2"
+            app:destination="@id/vueStagesSauvegardes" />
+        <action
+            android:id="@+id/action_ajoutÉtudiantFragment_to_accueilApp3"
+            app:destination="@id/accueilApp" />
+        <action
+            android:id="@+id/action_ajoutÉtudiantFragment_to_accueilApp4"
+            app:destination="@id/accueilApp" />
+        <action
+            android:id="@+id/action_ajoutÉtudiantFragment_to_vueStagesSauvegardes3"
+            app:destination="@id/vueStagesSauvegardes" />
+    </fragment>
+    <fragment
+        android:id="@+id/accueilApp"
+        android:name="com.example.stagetech.Étudiant.AccueilÉtudiant.accueilApp"
+        android:label="fragment_accueil_app"
+        tools:layout="@layout/fragment_accueil_app" >
+
+
+        <action
+            android:id="@+id/action_accueilApp_pop"
+            app:popUpTo="@id/accueilApp"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_accueilApp_to_vueStagesSauvegardes"
+            app:destination="@id/vueStagesSauvegardes" />
+        <action
+            android:id="@+id/action_accueilApp_to_pageRechercheStageFragment"
+            app:destination="@id/pageRechercheStageFragment" />
+        <action
+            android:id="@+id/action_accueilApp_to_vueStagesSauvegardes2"
+            app:destination="@id/vueStagesSauvegardes" />
+        <action
+            android:id="@+id/action_accueilApp_to_ajoutÉtudiantFragment"
+            app:destination="@id/ajoutÉtudiantFragment" />
+        <action
+            android:id="@+id/action_accueilApp_to_vueAjoutStage"
+            app:destination="@id/vueAjoutStage" />
+        <action
+            android:id="@+id/action_accueilApp_to_vueStagesSauvegardes3"
+            app:destination="@id/vueStagesSauvegardes" />
+        <action
+            android:id="@+id/action_accueilApp_to_ajoutÉtudiantFragment2"
+            app:destination="@id/ajoutÉtudiantFragment" />
+        <action
+            android:id="@+id/action_accueilApp_to_vueStagesSauvegardes4"
+            app:destination="@id/vueStagesSauvegardes" />
+    </fragment>
+    <fragment
+        android:id="@+id/vueStagesSauvegardes"
+        android:name="com.example.stagetech.Stage.Modèle.StageSauvegardees.VueStagesSauvegardes"
+        android:label="fragment_vue_stages_sauvegardes"
+        tools:layout="@layout/fragment_vue_stages_sauvegardes" >
+        <action
+            android:id="@+id/action_vueStagesSauvegardes_to_vueÉtudiant"
+            app:destination="@id/vueÉtudiant" />
+        <action
+            android:id="@+id/action_vueStagesSauvegardes_pop"
+            app:popUpTo="@id/vueStagesSauvegardes"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_vueStagesSauvegardes_to_vueÉtudiant2"
+            app:destination="@id/vueÉtudiant" />
+        <action
+            android:id="@+id/action_vueStagesSauvegardes_to_ajoutÉtudiantFragment"
+            app:destination="@id/ajoutÉtudiantFragment" />
+        <action
+            android:id="@+id/action_vueStagesSauvegardes_to_vueAjoutStage"
+            app:destination="@id/vueAjoutStage" />
+        <action
+            android:id="@+id/action_vueStagesSauvegardes_to_accueilApp"
+            app:destination="@id/accueilApp" />
+        <action
+            android:id="@+id/action_vueStagesSauvegardes_to_pageRechercheStageFragment"
+            app:destination="@id/pageRechercheStageFragment" />
+        <action
+            android:id="@+id/action_vueStagesSauvegardes_to_pageRechercheStageFragment2"
+            app:destination="@id/pageRechercheStageFragment" />
+        <action
+            android:id="@+id/action_vueStagesSauvegardes_to_accueilApp2"
+            app:destination="@id/accueilApp" />
+        <action
+            android:id="@+id/action_vueStagesSauvegardes_to_pageRechercheStageFragment3"
+            app:destination="@id/pageRechercheStageFragment" />
+        <action
+            android:id="@+id/action_vueStagesSauvegardes_to_accueilApp3"
+            app:destination="@id/accueilApp" />
+        <action
+            android:id="@+id/action_vueStagesSauvegardes_to_accueilApp4"
+            app:destination="@id/accueilApp" />
+        <action
+            android:id="@+id/action_vueStagesSauvegardes_to_vueÉtudiant3"
+            app:destination="@id/vueÉtudiant" />
+    </fragment>
 </navigation>

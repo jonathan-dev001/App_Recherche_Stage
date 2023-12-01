@@ -10,6 +10,8 @@ class ÉtudiantRepository (private val context: Context){
 
     fun ajouterÉtudiant(étudiant: Étudiant) {
         val db = dbHelper.writableDatabase
+        db.beginTransaction()
+
         val values = ContentValues().apply {
             put("nom", étudiant.nom)
             put("prénom", étudiant.prénom)
@@ -24,6 +26,8 @@ class ÉtudiantRepository (private val context: Context){
 
         }
         db.insert("étudiants", null, values)
+        db.setTransactionSuccessful()
+        db.endTransaction()
         db.close()
     }
 

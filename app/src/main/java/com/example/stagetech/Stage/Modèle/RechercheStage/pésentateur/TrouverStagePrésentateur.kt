@@ -1,19 +1,60 @@
 package com.example.stagetech.Stage.Modèle.RechercheStage.pésentateur
 
+import android.util.Log
 import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
+import com.example.stagetech.sourceDeDonnées.StageRepository
 import com.example.stagetech.sourceDeDonnées.sourcedonnées
+import com.example.stagetech.sourceDeDonnées.ÉtudiantRepository
 
 class TrouverStagePrésentateur (private val vue : ITrouverStagePresentateur.Vue,
-                                private val données: sourcedonnées
+                                private val repository: StageRepository,
                                 ): ITrouverStagePresentateur.Présentateur {
 
 
 
-    override fun afficherListeStages(offresStages: List<Stage>) {
-        vue.afficherListeStages(offresStages)
+    override fun getAllStages() {
+        // Fetch all stages from the repository
+     //   val allStages = repository.getAllStages()
+        val allStages = repository.getAllStages()
+        Log.d("Presenter", "allStages size: ${allStages.size}")
+
+        // Update the view with the list of stages
+        vue.afficherListeStages(allStages)
+    }
+
+//    override fun showAllStages() {
+//        val allStages = repository.getAllStages()
+//        vue.showAllStages(allStages)}
+
+    override fun searchByTitle(title: String) {
+        // Search stages by title in the repository
+        val stagesWithTitle = repository.searchStagesByTitle(title)
+        Log.d("Presenter", "$title titre:")
+
+        // Update the view with the filtered list
+        vue.afficherListeStages(stagesWithTitle)
+    }
+
+    override fun searchByCompany(company: String) {
+        // Search stages by company in the repository
+        val stagesWithCompany = repository.searchStagesByCompany(company)
+
+        // Update the view with the filtered list
+        vue.afficherListeStages(stagesWithCompany)
     }
 
 
+    //
+//    override fun afficherTousStages(offresStages: List<Stage>) {
+//        val stages = repository.getAllStages()
+//       // val stages = repository.getAllStages()
+//        vue.afficherTousStages(stages)
+//    }
+
+
+    override fun onStageSelected(stageId: Int) {
+        vue.showDetailsFragment(stageId)
+    }
 
     override fun onStageClicked(offreStage: Stage) {
         vue.afficherDetailsStage(offreStage)
@@ -23,6 +64,11 @@ class TrouverStagePrésentateur (private val vue : ITrouverStagePresentateur.Vue
         vue.afficherDetailsStage(offreStage)
     }
 
+//    override fun voirTousLesStages() {
+//       // val stages = repository.voirTousLesStages()
+//        val stages = repository.getAllStages()
+//        vue.afficherListeStages(stages)
+//    }
 
 
 

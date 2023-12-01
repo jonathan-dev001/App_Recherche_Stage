@@ -12,24 +12,25 @@ class sourcedonnées {
     init {
 
         // Exemple : Ajout de quelques entreprises fictives
-        ajouterEntreprise(Entreprise(1, "CWP Energy", "Notre spécialité, c'est d'optimiser! Et nous sommes fiers de notre expertise." +
+        ajouterEntreprise(Entreprise(1, "CWP", "Notre spécialité, c'est d'optimiser! Et nous sommes fiers de notre expertise." +
                 " Nous mettons à profit notre intelligence collective pour impacter la vie des gens en améliorant l'efficacité de la mobilité urbaine." +
                 " Nos solutions logicielles innovantes et nos services experts dans les domaines du transport collectif et des opérations postales sont " +
-                "reconnus partout dans le monde.", R.drawable.giro, 300,"HR@giro.ca", "https://www.CWPEnergy.com./","Montréal, QC",
+                "reconnus partout dans le monde.", R.drawable.cwp, 300,"HR@giro.ca", "https://www.CWPEnergy.com./","Montréal, QC",
 
             ))
         ajouterEntreprise(Entreprise(2, "workland", "Notre spécialité, c'est d'optimiser! Et nous sommes fiers de notre expertise." +
                 " Nous mettons à profit notre intelligence collective pour impacter la vie des gens en améliorant l'efficacité de la mobilité urbaine." +
                 " Nos solutions logicielles innovantes et nos services experts dans les domaines du transport collectif et des opérations postales sont " +
-                "reconnus partout dans le monde.", R.drawable.giro, 300,"HR@giro.ca", "https://www.workland.com/","Montréal, QC",
+                "reconnus partout dans le monde.",
+            R.drawable.workland, 300,"HR@giro.ca", "https://www.workland.com/","Montréal, QC",
             ))
-        ajouterEntreprise(Entreprise(3, "Apple", "Notre spécialité, c'est d'optimiser! Et nous sommes fiers de notre expertise." +
-                " Nous mettons à profit notre intelligence collective pour impacter la vie des gens en améliorant l'efficacité de la mobilité urbaine." +
-                " Nos solutions logicielles innovantes et nos services experts dans les domaines du transport collectif et des opérations postales sont " +
-                "reconnus partout dans le monde.", R.drawable.p, 300,"HR@giro.ca", "https://www.Apple.com/","Montréal, QC",
-
-            )
-                )
+//        ajouterEntreprise(Entreprise(3, "Apple", "Notre spécialité, c'est d'optimiser! Et nous sommes fiers de notre expertise." +
+//                " Nous mettons à profit notre intelligence collective pour impacter la vie des gens en améliorant l'efficacité de la mobilité urbaine." +
+//                " Nos solutions logicielles innovantes et nos services experts dans les domaines du transport collectif et des opérations postales sont " +
+//                "reconnus partout dans le monde.", R.drawable.p, 300,"HR@giro.ca", "https://www.Apple.com/","Montréal, QC",
+//
+//            )
+//                )
         ajouterEntreprise(Entreprise(4, "GIRO", "Notre spécialité, c'est d'optimiser! Et nous sommes fiers de notre expertise." +
                 " Nous mettons à profit notre intelligence collective pour impacter la vie des gens en améliorant l'efficacité de la mobilité urbaine." +
                 " Nos solutions logicielles innovantes et nos services experts dans les domaines du transport collectif et des opérations postales sont " +

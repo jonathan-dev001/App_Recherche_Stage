@@ -10,6 +10,8 @@ import android.view.ViewGroup
 import android.widget.Button
 import android.widget.EditText
 import android.widget.Toast
+import androidx.activity.OnBackPressedCallback
+import androidx.navigation.fragment.findNavController
 import com.example.stagetech.Entité.Étudiant
 import com.example.stagetech.R
 import com.example.stagetech.Stage.Modèle.DescriptionStage.Modèle.DescriptionStageModèle
@@ -30,6 +32,12 @@ class AjoutÉtudiantFragment : Fragment(), IÉtudiant.Vue {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
+        val callback = object : OnBackPressedCallback(true) {
+            override fun handleOnBackPressed() {
+                navigateUpOrCustomLogic()
+            }
+        }
+        requireActivity().onBackPressedDispatcher.addCallback(this, callback)
     }
 
     override fun onCreateView(
@@ -112,6 +120,11 @@ class AjoutÉtudiantFragment : Fragment(), IÉtudiant.Vue {
     override fun affichermessageCreationcompteAvecSucces(étudiant: Étudiant) {
         Toast.makeText(context, "Creation de compte avec success!", Toast.LENGTH_SHORT).show()
     }
+    private fun navigateUpOrCustomLogic() {
+        if (!findNavController().navigateUp()) {
 
+            requireActivity().finish()
+        }
+    }
 
 }

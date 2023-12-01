@@ -30,7 +30,7 @@
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="370dp"
-        android:layout_height="289dp"
+        android:layout_height="239dp"
         android:background="@color/white"
 
         android:padding="8dp"
@@ -73,7 +73,7 @@
             android:layout_height="71dp"
             android:text="Stage"
             android:textColor="@color/black"
-            android:textSize="16sp"
+            android:textSize="18sp"
             android:textStyle="bold"
             app:layout_constraintBottom_toTopOf="@+id/nomEntreprise"
             app:layout_constraintEnd_toEndOf="parent"
@@ -98,13 +98,13 @@
             android:layout_width="141dp"
             android:layout_height="38dp"
             android:layout_marginStart="6dp"
+            android:layout_marginTop="28dp"
             android:ems="10"
             android:inputType="text"
             android:text="mode de stage"
-            android:textSize="14sp"
-            app:layout_constraintBottom_toTopOf="@+id/buttonVoirPlus"
+            android:textSize="16sp"
             app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintHorizontal_bias="0.041"
+            app:layout_constraintHorizontal_bias="0.333"
             app:layout_constraintStart_toEndOf="@+id/address"
             app:layout_constraintTop_toBottomOf="@+id/nomEntreprise"
             tools:ignore="MissingConstraints" />
@@ -117,27 +117,11 @@
             android:ems="10"
             android:inputType="text"
             android:text="addresse"
-            android:textSize="14sp"
+            android:textSize="16sp"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/nomEntreprise"
-            app:layout_constraintVertical_bias="0.296"
-            tools:ignore="MissingConstraints" />
-
-        <Button
-            android:id="@+id/buttonVoirPlus"
-            android:layout_width="82dp"
-            android:layout_height="38dp"
-            android:backgroundTint="@color/yellow"
-            android:text="voir plus"
-            android:textColor="@color/black"
-            android:textSize="8sp"
-            app:layout_constraintBottom_toBottomOf="parent"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintHorizontal_bias="0.944"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toTopOf="parent"
-            app:layout_constraintVertical_bias="1.0"
+            app:layout_constraintVertical_bias="0.528"
             tools:ignore="MissingConstraints" />
 
 
