@@ -40,7 +40,7 @@
                     android:layout_alignParentEnd="true"
                     android:layout_centerVertical="true"
                     android:layout_marginEnd="0dp"
-                    android:text="Creation du compte Etudiant"
+                    android:text="Création compte étudiant"
                     android:textColor="@color/whiteTextColor" />
 
             </RelativeLayout>
@@ -131,14 +131,14 @@
                         android:layout_gravity="center_horizontal"
                         android:layout_marginTop="@dimen/loginViewsMargin"
                         android:background="@drawable/buttonbb"
-                        android:text="creer Compte" />
+                        android:text="créer compte" />
 
                     <TextView
                         style="@style/parent"
                         android:layout_marginTop="@dimen/loginViewsMargin"
                         android:minHeight="48dp"
                         android:onClick="onLoginClick"
-                        android:text="Already have an account?"
+                        android:text="Se connecter"
                         android:textAlignment="center"
                         android:textColor="@color/darkTextColor"
                         android:textSize="17sp"

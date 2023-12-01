@@ -1,6 +1,7 @@
 package com.example.stagetech.Stage.Modèle.DescriptionStage.Vue
 
 import android.app.AlertDialog
+import android.content.Intent
 import android.os.Bundle
 import androidx.fragment.app.Fragment
 import android.view.LayoutInflater
@@ -9,17 +10,18 @@ import android.view.ViewGroup
 import android.widget.Button
 import android.widget.ImageView
 import android.widget.TextView
+import android.widget.Toast
 import androidx.activity.OnBackPressedCallback
 import androidx.navigation.NavController
-import androidx.navigation.Navigation.findNavController
 import androidx.navigation.fragment.findNavController
 import com.example.stagetech.R
-import com.example.stagetech.Stage.Modèle.DescriptionStage.Modèle.DescriptionStageModèle
 import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
 import com.example.stagetech.Stage.Modèle.DescriptionStage.pésentateur.DescriptionStagePrésentateur
 import com.example.stagetech.Stage.Modèle.DescriptionStage.pésentateur.IDescriptionStage
 import com.example.stagetech.sourceDeDonnées.StageRepository
-import com.example.stagetech.sourceDeDonnées.sourcedonnées
+import android.net.Uri
+import com.example.stagetech.sourceDeDonnées.EntrepriseRepository
+
 
 class DescriptionStageFragement : Fragment(), IDescriptionStage.Vue {
 
@@ -91,10 +93,38 @@ class DescriptionStageFragement : Fragment(), IDescriptionStage.Vue {
 
         val buttonPostuler: Button = view?.findViewById(R.id.buttonPostuler)!!
         buttonPostuler.setOnClickListener {
-            présentateur.onPostulerClicked(stageId)
+            //présentateur.onPostulerClicked(stageId)
+
+        }
+
+        val EnvoyerCourrielHR: Button = view?.findViewById(R.id.EnvoyerCourrielHR)!!
+        EnvoyerCourrielHR.setOnClickListener {
+            envoyerCourriel(nomEntreprise.toString().lowercase())
         }
 
         return view
+    }
+
+    private fun envoyerCourriel(nomEntreprise : String) {
+        val intent = Intent(Intent.ACTION_SENDTO).apply {
+            data = Uri.parse("mailto:") // Use the "mailto:" scheme
+            putExtra(Intent.EXTRA_EMAIL, arrayOf(getEmailByNomEntreprise(nomEntreprise))) // Specify recipient email
+            putExtra(Intent.EXTRA_SUBJECT, "Sujet") // Specify email subject
+            putExtra(Intent.EXTRA_TEXT, "email") // Specify email body
+        }
+
+        // Verify that there's an activity to handle the intent
+        if (intent.resolveActivity(requireActivity().packageManager) != null) {
+            startActivity(intent)
+        } else {
+            // Handle the case where no email app is available
+            Toast.makeText(requireContext(), "Courriel introuvable", Toast.LENGTH_SHORT).show()
+        }
+    }
+
+    private fun getEmailByNomEntreprise(nomEntreprise : String): String {
+        val dbHelper = EntrepriseRepository(requireContext())
+        return dbHelper.getEmailRH(nomEntreprise)
     }
 
     override fun showStageDetails(stage: Stage) {

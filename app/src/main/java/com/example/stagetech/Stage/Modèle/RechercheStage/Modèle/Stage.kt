@@ -15,6 +15,7 @@ data class Stage (
     val taches: String,
     val competences: String,
     val modeStage: String,
+  //  var etudiantsPostules: MutableList<Etudiant> = mutableListOf(),
 ){
 
 

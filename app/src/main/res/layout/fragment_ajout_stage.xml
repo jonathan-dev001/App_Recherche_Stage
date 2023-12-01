@@ -18,15 +18,17 @@
         android:orientation="vertical"
         android:padding="20dp"
         android:background="@color/white">
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginBottom="30dp"
-        android:text="Publier une offre de stage"
-        android:textSize="25dp"
-        android:textStyle="bold" />
 
-    <EditText
+        <TextView
+            style="@style/TextAppearance.Widget.AppCompat.Toolbar.Title"
+            android:layout_width="336dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="30dp"
+            android:text="Publier une offre de stage"
+            android:textSize="25dp"
+            android:textStyle="bold" />
+
+        <EditText
         android:id="@+id/NomStage"
         android:layout_width="match_parent"
         android:layout_height="55dp"
@@ -84,29 +86,8 @@
         android:lines="4">
 
     </EditText>
-    <EditText
-        android:id="@+id/taches"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:layout_marginBottom="8dp"
-        android:gravity="top|start"
-        android:hint="Tache a faire"
-        android:inputType="textMultiLine"
-        android:lines="4" />
 
-    <EditText
-        android:id="@+id/competences"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:layout_marginBottom="8dp"
-        android:gravity="top|start"
-        android:hint="Competences "
-        android:inputType="textMultiLine"
-        android:lines="4"
-        />
-<!--    <RadioGroup-->
+        <!--    <RadioGroup-->
 <!--        android:layout_width="match_parent"-->
 <!--        android:layout_height="wrap_content"-->
 <!--        android:orientation="horizontal">-->
@@ -124,10 +105,32 @@
 <!--            android:text="Hybride"/>-->
 <!--    </RadioGroup>-->
         <EditText
+            android:id="@+id/taches"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"
+            android:gravity="top|start"
+            android:hint="Tâche à faire"
+            android:inputType="textMultiLine"
+            android:lines="4" />
+
+        <EditText
+            android:id="@+id/competences"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"
+            android:gravity="top|start"
+            android:hint="Compétence "
+            android:inputType="textMultiLine"
+            android:lines="4" />
+
+        <EditText
             android:id="@+id/modeStage"
             android:layout_width="match_parent"
             android:layout_height="55dp"
-            android:hint="mode de Stage" />
+            android:hint="mode: (En personne ou à distance)" />
 
 
         <androidx.appcompat.widget.AppCompatButton

@@ -85,8 +85,8 @@ class VueAjoutStage : Fragment(), IContratVPAjoutStage.Vue {
 
     override fun affichermessageSucces() {
         AlertDialog.Builder(requireContext())
-            .setTitle("Success")
-            .setMessage("Stage ajouté avec succees.")
+            .setTitle("Succès")
+            .setMessage("Stage ajouté avec succès.")
             .setPositiveButton("OK", null)
             .show()    }
 

@@ -31,6 +31,19 @@ class ÉtudiantRepository (private val context: Context){
         db.close()
     }
 
+//    private fun ajouterStageÀMesApplications(étudiantId: Int, stageId: Int) {
+//        val db = dbHelper.writableDatabase
+//        val values = ContentValues().apply {
+//            put(COLUMN_ÉTUDIANT_ID, étudiantId)
+//            put(COLUMN_STAGE_ID, stageId)
+//        }
+//
+//        // Insert the association into the table linking étudiants to stages (assuming you have such a table)
+//        db.insert(TABLE_ÉTUDIANTS_STAGES, null, values)
+//
+//        db.close()
+//    }
+
 
 
 

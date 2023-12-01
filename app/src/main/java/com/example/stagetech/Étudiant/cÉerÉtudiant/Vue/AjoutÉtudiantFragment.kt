@@ -112,13 +112,13 @@ class AjoutÉtudiantFragment : Fragment(), IÉtudiant.Vue {
 
     override fun affichermessageSucces() {
         AlertDialog.Builder(requireContext())
-            .setTitle("Success")
-            .setMessage("Account created successfully.")
+            .setTitle("Succès")
+            .setMessage("Création de compte avec succès!")
             .setPositiveButton("OK", null)
             .show()    }
 
     override fun affichermessageCreationcompteAvecSucces(étudiant: Étudiant) {
-        Toast.makeText(context, "Creation de compte avec success!", Toast.LENGTH_SHORT).show()
+        Toast.makeText(context, "Création de compte avec success!", Toast.LENGTH_SHORT).show()
     }
     private fun navigateUpOrCustomLogic() {
         if (!findNavController().navigateUp()) {

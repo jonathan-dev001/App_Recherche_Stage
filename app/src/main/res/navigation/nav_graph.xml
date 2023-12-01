@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/nav_graph"
-    app:startDestination="@id/pageRechercheStageFragment">
+    app:startDestination="@id/accueilApp">
 
     <fragment
         android:id="@+id/vueÉtudiant"
@@ -128,6 +128,15 @@
         <action
             android:id="@+id/action_vueAjoutStage_to_vueStagesSauvegardes2"
             app:destination="@id/vueStagesSauvegardes" />
+        <action
+            android:id="@+id/action_vueAjoutStage_to_ajoutÉtudiantFragment2"
+            app:destination="@id/ajoutÉtudiantFragment" />
+        <action
+            android:id="@+id/action_vueAjoutStage_to_vueStagesSauvegardes3"
+            app:destination="@id/vueStagesSauvegardes" />
+        <action
+            android:id="@+id/action_vueAjoutStage_to_accueilApp3"
+            app:destination="@id/accueilApp" />
     </fragment>
     <fragment
         android:id="@+id/ajoutÉtudiantFragment"
@@ -169,6 +178,33 @@
         <action
             android:id="@+id/action_ajoutÉtudiantFragment_to_vueStagesSauvegardes3"
             app:destination="@id/vueStagesSauvegardes" />
+        <action
+            android:id="@+id/action_ajoutÉtudiantFragment_to_accueilApp5"
+            app:destination="@id/accueilApp" />
+        <action
+            android:id="@+id/action_ajoutÉtudiantFragment_to_pageRechercheStageFragment"
+            app:destination="@id/pageRechercheStageFragment" />
+        <action
+            android:id="@+id/action_ajoutÉtudiantFragment_to_vueAjoutStage3"
+            app:destination="@id/vueAjoutStage" />
+        <action
+            android:id="@+id/action_ajoutÉtudiantFragment_to_vueStagesSauvegardes4"
+            app:destination="@id/vueStagesSauvegardes" />
+        <action
+            android:id="@+id/action_ajoutÉtudiantFragment_to_accueilApp6"
+            app:destination="@id/accueilApp" />
+        <action
+            android:id="@+id/action_ajoutÉtudiantFragment_to_vueAjoutStage4"
+            app:destination="@id/vueAjoutStage" />
+        <action
+            android:id="@+id/action_ajoutÉtudiantFragment_to_accueilApp7"
+            app:destination="@id/accueilApp" />
+        <action
+            android:id="@+id/action_ajoutÉtudiantFragment_to_accueilApp8"
+            app:destination="@id/accueilApp" />
+        <action
+            android:id="@+id/action_ajoutÉtudiantFragment_to_accueilApp9"
+            app:destination="@id/accueilApp" />
     </fragment>
     <fragment
         android:id="@+id/accueilApp"
@@ -205,6 +241,40 @@
         <action
             android:id="@+id/action_accueilApp_to_vueStagesSauvegardes4"
             app:destination="@id/vueStagesSauvegardes" />
+        <action
+            android:id="@+id/action_accueilApp_to_vueStagesSauvegardes5"
+            app:destination="@id/vueStagesSauvegardes" />
+        <action
+            android:id="@+id/action_accueilApp_to_ajoutÉtudiantFragment3"
+            app:destination="@id/ajoutÉtudiantFragment" />
+        <action
+            android:id="@+id/action_accueilApp_to_vueAjoutStage2"
+            app:destination="@id/vueAjoutStage" />
+        <action
+            android:id="@+id/action_accueilApp_to_pageRechercheStageFragment2"
+            app:destination="@id/pageRechercheStageFragment" />
+        <action
+            android:id="@+id/action_accueilApp_to_vueStagesSauvegardes6"
+            app:destination="@id/vueStagesSauvegardes" />
+        <action
+            android:id="@+id/action_accueilApp_to_pageRechercheStageFragment3"
+            app:destination="@id/pageRechercheStageFragment" />
+        <action
+            android:id="@+id/action_accueilApp_to_ajoutÉtudiantFragment4"
+            app:destination="@id/ajoutÉtudiantFragment" />
+        <action
+            android:id="@+id/action_accueilApp_to_ajoutÉtudiantFragment5"
+            app:destination="@id/ajoutÉtudiantFragment" />
+        <action
+            android:id="@+id/action_accueilApp_to_ajoutÉtudiantFragment6"
+            app:destination="@id/ajoutÉtudiantFragment" />
+        <action
+            android:id="@+id/action_accueilApp_to_ajoutÉtudiantFragment7"
+            app:destination="@id/ajoutÉtudiantFragment" />
+        <action
+            android:id="@+id/action_accueilApp_pop2"
+            app:popUpTo="@id/accueilApp"
+            app:popUpToInclusive="true" />
     </fragment>
     <fragment
         android:id="@+id/vueStagesSauvegardes"
@@ -251,5 +321,14 @@
         <action
             android:id="@+id/action_vueStagesSauvegardes_to_vueÉtudiant3"
             app:destination="@id/vueÉtudiant" />
+        <action
+            android:id="@+id/action_vueStagesSauvegardes_to_pageRechercheStageFragment4"
+            app:destination="@id/pageRechercheStageFragment" />
+        <action
+            android:id="@+id/action_vueStagesSauvegardes_to_vueAjoutStage2"
+            app:destination="@id/vueAjoutStage" />
+        <action
+            android:id="@+id/action_vueStagesSauvegardes_to_accueilApp5"
+            app:destination="@id/accueilApp" />
     </fragment>
 </navigation>

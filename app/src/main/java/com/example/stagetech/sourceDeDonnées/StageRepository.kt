@@ -43,8 +43,8 @@ class StageRepository (private val context: Context){
 
 }
 
-    fun getImageResourceIdFromCompanyName(companyName: String): Int {
-        return when (companyName.toLowerCase()) {
+    fun getImageResourceIdFromCompanyName(nomEntreprise: String): Int {
+        return when (nomEntreprise.lowercase()) {
             "cwp" -> R.drawable.cwp
             "workland" -> R.drawable.workland
             "apple" -> R.drawable.apple
