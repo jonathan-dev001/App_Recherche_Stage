@@ -83,18 +83,18 @@
                     android:text="Créer Compte Entreprise">
 
                 </androidx.appcompat.widget.AppCompatButton>
-                <TextView
-                    android:id="@+id/CompteExistDeja"
-                    style="@style/parent"
-                    android:layout_width="wrap_content"
-                    android:layout_height="22dp"
-                    android:minHeight="48dp"
-                    android:onClick="onLoginClick"
-                    android:text="Se Connecter"
-                    android:textAlignment="center"
-                    android:textColor="@color/darkTextColor"
-                    android:textSize="17sp"
-                    android:textStyle="bold" />
+<!--                <TextView-->
+<!--                    android:id="@+id/CompteExistDeja"-->
+<!--                    style="@style/parent"-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="22dp"-->
+<!--                    android:minHeight="48dp"-->
+<!--                    android:onClick="onLoginClick"-->
+<!--                    android:text="Se Connecter"-->
+<!--                    android:textAlignment="center"-->
+<!--                    android:textColor="@color/darkTextColor"-->
+<!--                    android:textSize="17sp"-->
+<!--                    android:textStyle="bold" />-->
             </LinearLayout>
         </LinearLayout>
     </androidx.cardview.widget.CardView>

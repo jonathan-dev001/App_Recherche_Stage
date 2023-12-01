@@ -275,6 +275,9 @@
             android:id="@+id/action_accueilApp_pop2"
             app:popUpTo="@id/accueilApp"
             app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_accueilApp_to_ajoutEntreprise"
+            app:destination="@id/ajoutEntreprise" />
     </fragment>
     <fragment
         android:id="@+id/vueStagesSauvegardes"
@@ -330,5 +333,18 @@
         <action
             android:id="@+id/action_vueStagesSauvegardes_to_accueilApp5"
             app:destination="@id/accueilApp" />
+    </fragment>
+    <fragment
+        android:id="@+id/ajoutEntreprise"
+        android:name="com.example.stagetech.Entreprise.AjoutEntreprise"
+        android:label="fragment_ajout_entreprise"
+        tools:layout="@layout/fragment_ajout_entreprise" >
+        <action
+            android:id="@+id/action_ajoutEntreprise_to_accueilApp"
+            app:destination="@id/accueilApp" />
+        <action
+            android:id="@+id/action_ajoutEntreprise_pop"
+            app:popUpTo="@id/ajoutEntreprise"
+            app:popUpToInclusive="true" />
     </fragment>
 </navigation>

@@ -56,8 +56,8 @@ class accueilApp : Fragment() {
 
 
         val btnAjouterEntreprise = activity?.findViewById<Button>(R.id.btnAjouterEntreprise)
-        btnAjouterEtudiant?.setOnClickListener( View.OnClickListener {
-            navControlleur.navigate(R.id.action_accueilApp_to_ajoutÉtudiantFragment)
+        btnAjouterEntreprise?.setOnClickListener( View.OnClickListener {
+            navControlleur.navigate(R.id.action_accueilApp_to_ajoutEntreprise)
         })
 
     }
