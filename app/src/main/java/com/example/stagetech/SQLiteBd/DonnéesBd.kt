@@ -1,10 +1,14 @@
-package com.example.stagetech.SQLiteBd
+package com.example.stagetech.sourceDeDonnées
 
 import android.content.ContentValues
 import android.content.Context
 import android.database.Cursor
 import android.database.SQLException
 import android.database.sqlite.SQLiteDatabase
+import androidx.compose.runtime.snapshots.readable
+import com.example.stagetech.Entité.Candidature
+import android.database.sqlite.SQLiteOpenHelper
+import com.example.stagetech.SQLiteBd.DatabaseHelper
 
 class DonnéesBd(context: Context) {
 
@@ -54,6 +58,26 @@ class DonnéesBd(context: Context) {
     fun obtenirCandidaturesParÉtudiantId(étudiantId: Int): Cursor {
         val requete = "SELECT * FROM ${Contrat.EntréeCandidature.NOM_TABLE} WHERE ${Contrat.EntréeCandidature.COLONNE_ID_ÉTUDIANT} = $étudiantId"
         return baseDonnees.rawQuery(requete, null)
+    }
+
+    fun insererCandidature(candidature: Candidature): Long {
+        val values = ContentValues().apply {
+            put(Contrat.EntréeCandidature.COLONNE_ID_STAGE, candidature.id_stage)
+            put(Contrat.EntréeCandidature.COLONNE_ID_ÉTUDIANT, candidature.etudiant.idÉtudiant)
+            put(Contrat.EntréeCandidature.COLONNE_CV, candidature.cv)
+            put(Contrat.EntréeCandidature.COLONNE_RELEVÉ_NOTES, candidature.relevé_notes)
+            put(Contrat.EntréeCandidature.COLONNE_ÉTAT, candidature.état)
+        }
+
+        return baseDonnees.insert(Contrat.EntréeCandidature.NOM_TABLE, null, values)
+    }
+
+    fun supprimerCandidature(candidatureId: Int): Int {
+        return baseDonnees.delete(
+            Contrat.EntréeCandidature.NOM_TABLE,
+            "${Contrat.EntréeCandidature.COLONNE_ID} = ?",
+            arrayOf(candidatureId.toString())
+        )
     }
 
 }
