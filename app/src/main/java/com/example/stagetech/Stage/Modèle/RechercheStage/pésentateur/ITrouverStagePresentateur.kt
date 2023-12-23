@@ -16,7 +16,7 @@ interface ITrouverStagePresentateur {
         fun showFilteredStages(stagesWithCompany: List<Stage>)
        // fun showAllStages(allStages: List<Stage>) {}
 
-        fun voirTousLesStages()
+        suspend fun voirTousLesStages()
     }
 
     interface Présentateur {
@@ -27,7 +27,7 @@ interface ITrouverStagePresentateur {
         fun onStageSelected(stageId: Int)
 
         //
-        fun getAllStages()
+        suspend fun getAllStages()
 
         fun searchByTitle(title: String)
         fun searchByCompany(company: String)

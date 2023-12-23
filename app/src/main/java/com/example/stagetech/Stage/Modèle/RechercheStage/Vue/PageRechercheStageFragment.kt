@@ -8,19 +8,19 @@ import android.view.ViewGroup
 import androidx.activity.OnBackPressedCallback
 import androidx.appcompat.widget.SearchView
 import androidx.fragment.app.Fragment
+import androidx.lifecycle.lifecycleScope
 import androidx.navigation.NavController
 import androidx.navigation.Navigation
-import androidx.navigation.Navigation.findNavController
 import androidx.navigation.fragment.findNavController
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
+import com.example.stagetech.Api.RetrofitClient.apiService
 import com.example.stagetech.R
-import com.example.stagetech.Stage.Modèle.DescriptionStage.Vue.DescriptionStageFragement
 import com.example.stagetech.Stage.Modèle.RechercheStage.Modèle.Stage
 import com.example.stagetech.Stage.Modèle.RechercheStage.pésentateur.ITrouverStagePresentateur
 import com.example.stagetech.Stage.Modèle.RechercheStage.pésentateur.TrouverStagePrésentateur
-import com.example.stagetech.sourceDeDonnées.StageRepository
-import com.example.stagetech.sourceDeDonnées.sourcedonnées
+import com.example.stagetech.sourceDeDonnées.SourceDonneesDistante
+import kotlinx.coroutines.launch
 
 
 class PageRechercheStageFragment : Fragment(), ITrouverStagePresentateur.Vue {
@@ -34,7 +34,7 @@ class PageRechercheStageFragment : Fragment(), ITrouverStagePresentateur.Vue {
     lateinit var navControlleur: NavController
 
     private val présentateur: ITrouverStagePresentateur.Présentateur by lazy {
-        TrouverStagePrésentateur(this, StageRepository((requireContext())))
+        TrouverStagePrésentateur(this,  SourceDonneesDistante(apiService))
     }
 
     override fun onCreateView(
@@ -69,7 +69,9 @@ class PageRechercheStageFragment : Fragment(), ITrouverStagePresentateur.Vue {
             }
         })
 
-        présentateur.getAllStages()
+        lifecycleScope.launch {
+            présentateur.getAllStages()
+        }
 
         setupOnBackPressedCallback()
 
@@ -81,7 +83,7 @@ class PageRechercheStageFragment : Fragment(), ITrouverStagePresentateur.Vue {
         super.onViewCreated(view, savedInstanceState)
         navControlleur = Navigation.findNavController(view)
 
-        }
+    }
 
     override fun afficherListeStages(listeStages: List<Stage>) {
         Log.d("AllStagesFragment", "List size: ${listeStages.size}")
@@ -91,13 +93,13 @@ class PageRechercheStageFragment : Fragment(), ITrouverStagePresentateur.Vue {
 
 
     override fun showDetailsFragment(stageId: Int) {
-présentateur.onStageSelected(stageId)    }
+        présentateur.onStageSelected(stageId)    }
 
 
-    override fun voirTousLesStages() {
+    override suspend fun voirTousLesStages() {
         présentateur.getAllStages()
 
-}
+    }
 
     override fun showFilteredStages(stages: List<Stage>) {
         //présentateur.afficherListeStages(stages)
