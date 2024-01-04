@@ -1,0 +1,96 @@
+* Sprints
+** Coéquipiers :
+1. Jonathan
+2. Yasmine
+3. Chrysler
+4. Imène
+
+** Sprint 1
+|                                           | Note |  1 |  2 |  3 |  4 | 5 |
+| Qualité du prototype d'interface :        | A    |    |    |    |    |   |
+|                                           |      |    |    |    |    |   |
+| Présentation :                            | A    |    |    |    |    |   |
+|                                           |      |    |    |    |    |   |
+| Évaluation du travail par les pairs (50%) | ×    |  A |  A |  A |  A |   |
+| Participation à la présentation     (50%) | ×    |  A |  A |  A |  A |   |
+|-------------------------------------------+------+----+----+----+----+---|
+| Total                                     |      | 10 | 10 | 10 | 10 |   |
+
+** Sprint 2
+|                                            | Note |           1 | 2 | 3 | 4 | 5 |
+| Qualité du développement :                 | B    |             |   |   |   |   |
+|                                            |      |             |   |   |   |   |
+| Présentation :                             | A    |             |   |   |   |   |
+|                                            |      |             |   |   |   |   |
+| Évaluation du travail par les pairs (50%): | ×    |           B | A | A | A |   |
+| Part du travail commité sur Gitlab (50%):  | ×    | C (minimal) | A | A | A |   |
+|--------------------------------------------+------+-------------+---+---+---+---|
+| Total                                      |      |         6.3 | 9 | 9 | 9 |   |
+
+** Sprint 3
+|                                            | Note |   1 |                 2 |  3 |  4 | 5 |
+| Qualité du développement :                 | B    |     |                   |    |    |   |
+|                                            |      |     |                   |    |    |   |
+| Présentation :                             | A    |     |                   |    |    |   |
+|                                            |      |     |                   |    |    |   |
+| Évaluation du travail par les pairs (50%): | ×    |   B |     C (pas remis) |  A |  A |   |
+| Part du travail commité sur Gitlab (50%):  | ×    |   C | E (pas de commit) |  A |  A |   |
+|--------------------------------------------+------+-----+-------------------+----+----+---|
+| Total                                      |      | 5.4 |               2.7 | 10 | 10 |   |
+
+** Sprint 4
+|                                            | Note |            1 |  2 | 3             |  4 | 5 |
+| Qualité du développement :                 | A    |              |    |               |    |   |
+|                                            |      |              |    |               |    |   |
+| Présentation :                             | A    |              |    | (absent)      |    |   |
+|                                            |      |              |    |               |    |   |
+| Évaluation du travail par les pairs (50%): | ×    |            B |  A | D (non remis) |  A |   |
+| Part du travail commité sur Gitlab (50%):  | ×    | C  (minimal) |  A | C (minimal)   |  A |   |
+|--------------------------------------------+------+--------------+----+---------------+----+---|
+| Total                                      |      |            7 | 10 | 2             | 10 |   |
+
+** Livraison finale
+|                                            |     | Note |    1 |    2 |    3 |    4 | 5 |
+| Éléments techniques                        |     |      |      |      |      |      |   |
+| - 2 écrans fonctionnels                    | /5  | A    |      |      |      |      |   |
+| - Échange de données                       | /5  | A    |      |      |      |      |   |
+| - Sauvegardes locales                      | /3  | C    |      |      |      |      |   |
+| - Interaction Android                      | /3  | A    |      |      |      |      |   |
+|                                            |     |      |      |      |      |      |   |
+| IU                                         |     |      |      |      |      |      |   |
+| - Ergonomie                                | /5  | A    |      |      |      |      |   |
+| - I18n                                     | /3  | X    |      |      |      |      |   |
+|                                            |     |      |      |      |      |      |   |
+| Architecture                               |     |      |      |      |      |      |   |
+| - 3-tiers                                  |     |      |      |      |      |      |   |
+| -- Séparation MVP                          | /5  | B    |      |      |      |      |   |
+| -- Source de données                       | /5  | B    |      |      |      |      |   |
+| -- Abstractions                            | /5  | B    |      |      |      |      |   |
+| - Utilisation de fils d'exécution          | /5  | A    |      |      |      |      |   |
+|                                            |     |      |      |      |      |      |   |
+| Assurance qualité                          |     |      |      |      |      |      |   |
+| - Tests Présentateurs/Modèles              | /2  | X    |      |      |      |      |   |
+| - Tests Interacteurs/Entités               | /2  | X    |      |      |      |      |   |
+| - Tests Accès aux données                  | /2  | X    |      |      |      |      |   |
+|                                            |     |      |      |      |      |      |   |
+| Présentation                               |     |      |      |      |      |      |   |
+| - Démontre la présence des fonctionnalités | /5  | B    |      |      |      |      |   |
+| - Démontre la robustesse                   | /5  | B    |      |      |      |      |   |
+| - Qualité de l'interface utilisateur       | /5  | A    |      |      |      |      |   |
+| - Clarté de la présentation                | /5  | A    |      |      |      |      |   |
+| - Pertinence des démonstrations            | /5  | A    |      |      |      |      |   |
+|                                            | /75 | 66.8 |      |      |      |      |   |
+| Participation                              |     |      |      |      |      |      |   |
+|--------------------------------------------+-----+------+------+------+------+------+---|
+| Participation à la présentation            | ×½  |      |    E |    E |    E |    A |   |
+| Participation au projet                    | ×½  |      |    D |    B |    C |    A |   |
+|                                            |     |      | 17.8 | 71.3 | 53.5 | 89.1 |   |
+
+* Légende :
+A=100%
+B=80%
+C=60%
+D=40%
+E=0%
+X=Absent ou non rendu
+
